@@ -1,4 +1,5 @@
 """Builds the Unveiled FC legal site (English and Arabic) into the folder given as the first argument."""
+import json
 import os
 import sys
 
@@ -453,25 +454,47 @@ STATIC = {
     + "</urlset>\n",
     "favicon.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0E1311"/>'
     '<circle cx="16" cy="16" r="9" fill="none" stroke="#C6F432" stroke-width="3"/><circle cx="16" cy="16" r="3" fill="#C6F432"/></svg>\n',
+    # Pages serves this for any unknown path, so shared game links (/daily/1, /unmask/1, /room/CODE) land here
+    # without the app. Every link starts at the root; chat apps use its title in link previews.
     "404.html": """<!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'; script-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests; script-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
-<title>Page not found · Unveiled FC</title>
-<link rel="stylesheet" href="/unveiledfc-legal/style.css">
+<title>Unveiled FC · لاعب الظل</title>
+<meta name="description" content="A football guessing game for iPhone and iPad, in English and Arabic. Coming soon to the App Store.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <main id="main" class="wrap">
-<h1>Page not found</h1>
-<p><a href="/unveiledfc-legal/">Unveiled FC</a> · <a href="/unveiledfc-legal/ar/" lang="ar" hreflang="ar">لاعب الظل</a></p>
+<section class="hero">
+<h1>Unveiled FC</h1>
+<p class="lead">A football guessing game for iPhone and iPad, in English and Arabic. Name the footballer from their clubs in <strong>Footsteps</strong>, or from three clues in <strong>Unmask</strong>.</p>
+<p>Unveiled FC is coming soon to the App Store. Once it is installed, links like this one open in the app.</p>
+<p><a href="/">About Unveiled FC</a></p>
+</section>
+<section class="hero" lang="ar" dir="rtl">
+<h1>لاعب الظل</h1>
+<p class="lead">لعبة تخمين كروية للآيفون والآيباد، بالعربية والإنجليزية. اعرف اللاعب من أنديته في <strong>مشوار نجم</strong>، أو من ثلاثة تلميحات في <strong>اكتشف النجم</strong>.</p>
+<p>لاعب الظل قادم قريبًا إلى App Store. بعد تثبيته، تُفتح روابط مثل هذا الرابط في التطبيق.</p>
+<p><a href="/ar/">عن لاعب الظل</a></p>
+</section>
 </main>
 </body>
 </html>
 """,
+    # Universal links: only the shared game links open the app; every other page stays on the web.
+    ".well-known/apple-app-site-association": json.dumps({"applinks": {"details": [{
+        "appIDs": ["5KD3Y8GZ77.com.iNoor.Unveiled-FC"],
+        "components": [{"/": "/daily/*"}, {"/": "/unmask/*"}, {"/": "/room/*"}],
+    }]}}, indent=2) + "\n",
 }
 for name, text in STATIC.items():
-    with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+    path = os.path.join(OUT, name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
         f.write(text)

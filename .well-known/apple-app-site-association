@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "5KD3Y8GZ77.com.iNoor.Unveiled-FC"
+        ],
+        "components": [
+          {
+            "/": "/daily/*"
+          },
+          {
+            "/": "/unmask/*"
+          },
+          {
+            "/": "/room/*"
+          }
+        ]
+      }
+    ]
+  }
+}
