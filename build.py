@@ -128,7 +128,7 @@ PAGES["privacy/"] = {
 <p>If you delete the app without deleting your account first, your games stay on our server, linked only to a random guest account that names no one.</p>
 
 <h2 id="children">7. Children</h2>
-<p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
+<p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. If you say you are 13 to 17, we tell Google, so that it applies its protections for teens. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
 <p>In some countries you must be older than 13 to agree to the use of your data yourself, up to 16 in parts of the European Union. If you are younger than that, ask a parent or guardian to make the ad choice in Google’s consent form for you. If you believe a child under 13 is playing, email us.</p>
 
 <h2 id="rights">8. Your rights</h2>
@@ -236,7 +236,7 @@ PAGES["privacy/"] = {
 <p>إذا حذفت التطبيق دون حذف حسابك أولًا، تبقى مبارياتك على خادمنا مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد.</p>
 
 <h2 id="children">7. الأطفال</h2>
-<p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
+<p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة. وإذا ذكرت أن عمرك بين 13 و17 سنة، نخبر Google بذلك لتطبّق حمايتها للمراهقين. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
 <p>في بعض البلدان يجب أن يكون عمرك أكثر من 13 سنة لتوافق بنفسك على استخدام بياناتك، وقد يصل ذلك إلى 16 سنة في بعض دول الاتحاد الأوروبي. إذا كنت أصغر من ذلك، فاطلب من أحد والديك أو وليّك أن يختار عنك في نموذج موافقة Google على الإعلانات. وإذا كنت تعتقد أن طفلًا دون 13 سنة يلعب، فراسلنا.</p>
 
 <h2 id="rights">8. حقوقك</h2>
