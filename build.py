@@ -259,7 +259,7 @@ PAGES["terms/"] = {
 </ul>
 
 <h2 id="no-gambling">4. No gambling, no money prizes</h2>
-<p>Unveiled FC has no betting, no wagers and no prizes of money or anything of monetary value. Nothing in the app is random: there are no loot boxes, spins or mystery rewards. Points, results, ratings, divisions and rewards have no cash value and cannot be sold, traded or exchanged.</p>
+<p>Unveiled FC has no betting, no wagers and no prizes of money or anything of monetary value. No reward in the app is random: there are no loot boxes, spins or mystery rewards. Points, results, ratings, divisions and rewards have no cash value and cannot be sold, traded or exchanged.</p>
 
 <h2 id="fair">5. Fair play</h2>
 <p>Do not cheat, use bots, scripts or automated tools, interfere with the app or our server, exploit bugs, use a modified copy of the app, lose on purpose or arrange results in ranked, reverse engineer the app except where the law allows it, or use the app to break the law. We may suspend or end access for anyone who does.</p>
@@ -305,7 +305,7 @@ PAGES["terms/"] = {
 </ul>
 
 <h2 id="no-gambling">4. لا مقامرة ولا جوائز مالية</h2>
-<p>لا يوجد في لاعب الظل رهان ولا مراهنة ولا جوائز نقدية أو ذات قيمة مالية. لا شيء في التطبيق عشوائي: لا صناديق غنائم ولا عجلات حظ ولا مكافآت غامضة. النقاط والنتائج والتصنيفات والدرجات والمكافآت لا قيمة نقدية لها، ولا يجوز بيعها أو تداولها أو استبدالها.</p>
+<p>لا يوجد في لاعب الظل رهان ولا مراهنة ولا جوائز نقدية أو ذات قيمة مالية. لا مكافأة عشوائية في التطبيق: لا صناديق غنائم ولا عجلات حظ ولا مكافآت غامضة. النقاط والنتائج والتصنيفات والدرجات والمكافآت لا قيمة نقدية لها، ولا يجوز بيعها أو تداولها أو استبدالها.</p>
 
 <h2 id="fair">5. اللعب النظيف</h2>
 <p>لا تغش، ولا تستخدم برامج آلية أو نصوصًا برمجية أو أدوات تلقائية، ولا تعبث بالتطبيق أو بخادمنا، ولا تستغل الأخطاء، ولا تستخدم نسخة معدّلة من التطبيق، ولا تتعمّد الخسارة أو تتفق على النتائج في مباريات التصنيف، ولا تفكك التطبيق إلا حيث يسمح القانون، ولا تستخدمه لمخالفة القانون. قد نوقف أو ننهي وصول من يفعل ذلك.</p>
@@ -342,6 +342,8 @@ PAGES["support/"] = {
 <li><strong>Footsteps:</strong> a footballer’s clubs appear one at a time, first to last. You have two guesses. Name them before the last club for 2 points, or after it for 1.</li>
 <li><strong>Who am I?</strong> Three clues appear, from hard to easy. You have two guesses. Name the player on clue 1, 2 or 3 for 3, 2 or 1 points.</li>
 <li>Each game has a <strong>daily puzzle</strong>, the same for everyone, with a result you can share without spoilers.</li>
+<li><strong>Friend rooms:</strong> create a room and share its code or invite link, or join a friend’s room with their code. The host starts the match, and the first correct guess ends each round for everyone.</li>
+<li><strong>Ranked:</strong> play one rival at a time. The first correct guess ends each round for both of you, and the result changes your rating for the monthly season. Leaving a match counts as a loss.</li>
 </ul>
 <h2 id="faq">Common questions</h2>
 <h3>I changed or reset my phone and my games are gone.</h3>
@@ -364,6 +366,8 @@ PAGES["support/"] = {
 <li><strong>مشوار نجم:</strong> تظهر أندية اللاعب واحدًا تلو الآخر، من الأول إلى الأخير. لديك تخمينان. اعرفه قبل آخر نادٍ لتحصل على نقطتين، أو بعده لتحصل على نقطة.</li>
 <li><strong>اكتشف النجم:</strong> تظهر ثلاثة تلميحات من الأصعب إلى الأسهل. لديك تخمينان. اعرف اللاعب عند التلميح 1 أو 2 أو 3 لتحصل على 3 أو 2 أو 1 نقطة.</li>
 <li>لكل لعبة <strong>لغز يومي</strong> واحد للجميع، ونتيجة يمكنك مشاركتها دون كشف الإجابة.</li>
+<li><strong>غرف الأصدقاء:</strong> أنشئ غرفة وشارك رمزها أو رابط الدعوة، أو انضم إلى غرفة صديقك برمزها. يبدأ المضيف المباراة، وأول تخمين صحيح ينهي الجولة للجميع.</li>
+<li><strong>مباريات التصنيف:</strong> العب ضد منافس واحد في كل مباراة. أول تخمين صحيح ينهي الجولة لكليكما، وتغيّر النتيجة نقاط تصنيفك في الموسم الشهري. مغادرة المباراة تُحتسب خسارة.</li>
 </ul>
 <h2 id="faq">أسئلة شائعة</h2>
 <h3>غيّرت هاتفي أو أعدت ضبطه واختفت مبارياتي.</h3>
