@@ -108,7 +108,7 @@ PAGES["privacy/"] = {
 <li><strong>GitHub</strong> (GitHub, Inc., United States) hosts this website, including the page a shared link or room invite opens when the app is not installed. GitHub logs visitors’ internet addresses for security. We do not see those logs.</li>
 </ul>
 <p>Daily reminders are scheduled on your device. No push notification token is sent to us.</p>
-<p>These providers handle data under their own data processing terms. Where data leaves your country, those terms include the safeguards the law requires, such as the European Commission’s standard contractual clauses.</p>
+<p>These providers handle data under their own data processing terms. Where data leaves your country, those terms include the safeguards the law requires, such as the European Commission’s standard contractual clauses. Email us if you want to know more about them.</p>
 
 <h2 id="bases">5. Legal bases</h2>
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
@@ -129,18 +129,33 @@ PAGES["privacy/"] = {
 
 <h2 id="children">7. Children</h2>
 <p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
+<p>In some countries you must be older than 13 to agree to the use of your data yourself, up to 16 in parts of the European Union. If you are younger than that, ask a parent or guardian to make the ad choice in Google’s consent form for you. If you believe a child under 13 is playing, email us.</p>
 
 <h2 id="rights">8. Your rights</h2>
-<p>Depending on where you live, you may have the right to access, correct, delete or export your data, to object to or restrict how we use it, and to withdraw consent. You can delete your account and change your ad choices in the app yourself. For anything else, contact us (section 11). You can also complain to your data protection authority, for example SDAIA in Saudi Arabia, the authority in your EU country or the ICO in the United Kingdom.</p>
+<p>You can use these rights wherever you live:</p>
+<ul>
+<li><strong>See</strong> the data we keep about you and get a copy of it, in a common machine-readable format if you ask.</li>
+<li><strong>Correct</strong> data that is wrong.</li>
+<li><strong>Delete</strong> your account and its data. You can do this yourself in the app (section 6).</li>
+<li><strong>Object</strong> to uses based on our legitimate interests, or ask us to <strong>restrict</strong> how we use your data.</li>
+<li><strong>Withdraw consent</strong> for ads at any time (section 3). This does not affect what was done before.</li>
+</ul>
+<p>To use them, email us (section 11). We answer within one month, or within 45 days in the United States, and we tell you if the law allows us more time and we need it. It is free, and we will not treat you differently for asking. A guest account names no one, so we may ask for details of your games to find yours. If we still cannot tell which account is yours, we may not be able to act on an email request, but you can delete the account yourself in the app.</p>
+<p>We do not make decisions based only on automated processing that have legal or similarly significant effects on you.</p>
+<p>You can also complain to your data protection authority, for example SDAIA in Saudi Arabia, <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">the authority in your EU country</a> or the ICO in the United Kingdom.</p>
+<p><strong>United States:</strong> we do not sell your personal data, share it for targeted advertising or use it for profiling. If we refuse a request, you can ask us to look at it again.</p>
 
 <h2 id="security">9. Security</h2>
 <p>All traffic between the app and our server is encrypted. Your guest sign-in is kept in your device’s Keychain, and the server stores only a hashed password. The server, not the app, decides game results and scores. Only the developer can reach the production server, and that access is protected by multi-factor authentication.</p>
+<p>If a data breach is likely to put you at risk, we will tell the authorities and the affected players as the law requires, including the authority within 72 hours where the GDPR or the UK GDPR applies. Because we have no contact details for guests, we would tell you on this website and, where we can, in the app. To report a security problem, email us (section 11).</p>
 
 <h2 id="changes">10. Changes to this policy</h2>
 <p>If we change this policy, we will update the date at the top. If a change affects what we collect or how we use it, we will tell you in the app first.</p>
 
 <h2 id="contact">11. Contact</h2>
 {CONTACT_EN}
+<h3 id="eu">Contact for the EU and the UK</h3>
+<p>If you are in the European Economic Area or the United Kingdom, or you are a data protection authority there, contact <strong>Unveiled FC</strong> at <a href="mailto:{EMAIL}">{EMAIL}</a> about anything to do with personal data. We have no office in the EU or the UK.</p>
 """),
     "ar": ("سياسة الخصوصية", "ما يحفظه لاعب الظل ولماذا، ومن يتعامل معه، ومدة حفظه، وكيف تحذفه.", f"""
 <h1>سياسة الخصوصية</h1>
@@ -201,7 +216,7 @@ PAGES["privacy/"] = {
 <li><strong>GitHub</strong> (شركة GitHub, Inc. في الولايات المتحدة) تستضيف هذا الموقع، ومنه الصفحة التي يفتحها رابط مشارَك أو دعوة غرفة حين لا يكون التطبيق مثبتًا. تسجّل GitHub عناوين الإنترنت للزوار لأغراض الأمان، ولا نطّلع على هذه السجلات.</li>
 </ul>
 <p>التذكيرات اليومية تُجدول على جهازك، ولا يُرسل إلينا أي رمز للإشعارات.</p>
-<p>يتعامل هؤلاء المزوّدون مع البيانات وفق شروط معالجة البيانات الخاصة بهم. وحين تنتقل البيانات خارج بلدك، تتضمن هذه الشروط الضمانات التي يطلبها القانون، مثل البنود التعاقدية القياسية للمفوضية الأوروبية.</p>
+<p>يتعامل هؤلاء المزوّدون مع البيانات وفق شروط معالجة البيانات الخاصة بهم. وحين تنتقل البيانات خارج بلدك، تتضمن هذه الشروط الضمانات التي يطلبها القانون، مثل البنود التعاقدية القياسية للمفوضية الأوروبية. راسلنا إذا أردت معرفة المزيد عنها.</p>
 
 <h2 id="bases">5. الأسس النظامية</h2>
 <p>حين تطلب قوانين مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، أو نظام حماية البيانات الشخصية في المملكة العربية السعودية، أساسًا نظاميًا، فإننا نعتمد على:</p>
@@ -222,18 +237,33 @@ PAGES["privacy/"] = {
 
 <h2 id="children">7. الأطفال</h2>
 <p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
+<p>في بعض البلدان يجب أن يكون عمرك أكثر من 13 سنة لتوافق بنفسك على استخدام بياناتك، وقد يصل ذلك إلى 16 سنة في بعض دول الاتحاد الأوروبي. إذا كنت أصغر من ذلك، فاطلب من أحد والديك أو وليّك أن يختار عنك في نموذج موافقة Google على الإعلانات. وإذا كنت تعتقد أن طفلًا دون 13 سنة يلعب، فراسلنا.</p>
 
 <h2 id="rights">8. حقوقك</h2>
-<p>بحسب مكان إقامتك، قد يحق لك الاطلاع على بياناتك وتصحيحها وحذفها والحصول على نسخة منها، والاعتراض على استخدامها أو تقييده، وسحب موافقتك. يمكنك بنفسك حذف حسابك وتغيير خيارات الإعلانات من التطبيق. ولأي طلب آخر، تواصل معنا (القسم 11). ويمكنك أيضًا تقديم شكوى إلى جهة حماية البيانات في بلدك، مثل الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) في المملكة العربية السعودية.</p>
+<p>يمكنك استخدام هذه الحقوق أينما كنت تعيش:</p>
+<ul>
+<li><strong>الاطلاع</strong> على البيانات التي نحفظها عنك والحصول على نسخة منها، وبصيغة شائعة تقرؤها الأجهزة إذا طلبت ذلك.</li>
+<li><strong>تصحيح</strong> البيانات غير الصحيحة.</li>
+<li><strong>حذف</strong> حسابك وبياناته. يمكنك فعل ذلك بنفسك من التطبيق (القسم 6).</li>
+<li><strong>الاعتراض</strong> على ما نستخدمه بناءً على مصلحتنا المشروعة، أو طلب <strong>تقييد</strong> استخدامنا لبياناتك.</li>
+<li><strong>سحب الموافقة</strong> على الإعلانات متى شئت (القسم 3). ولا يؤثر ذلك في ما تم قبله.</li>
+</ul>
+<p>لاستخدام هذه الحقوق، راسلنا (القسم 11). نرد خلال شهر واحد، أو خلال 45 يومًا في الولايات المتحدة، ونخبرك إذا سمح لنا القانون بوقت أطول واحتجنا إليه. الطلب مجاني، ولن نعاملك بشكل مختلف بسببه. حساب الضيف لا يحدد هوية أحد، لذلك قد نطلب تفاصيل عن مبارياتك لنعثر على حسابك. وإذا لم نتمكن من معرفته، فقد لا نستطيع تنفيذ الطلب المرسل بالبريد، لكن يمكنك حذف الحساب بنفسك من التطبيق.</p>
+<p>لا نتخذ قرارات تعتمد على المعالجة الآلية وحدها وتترتب عليها آثار قانونية أو آثار كبيرة مشابهة عليك.</p>
+<p>ويمكنك أيضًا تقديم شكوى إلى جهة حماية البيانات في بلدك، مثل الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) في المملكة العربية السعودية، أو <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">الجهة المختصة في بلدك بالاتحاد الأوروبي</a>، أو مكتب مفوض المعلومات (ICO) في المملكة المتحدة.</p>
+<p><strong>الولايات المتحدة:</strong> لا نبيع بياناتك الشخصية، ولا نشاركها للإعلانات الموجّهة، ولا نستخدمها لبناء ملفات عنك. وإذا رفضنا طلبًا، يمكنك أن تطلب منا مراجعته مرة أخرى.</p>
 
 <h2 id="security">9. الأمان</h2>
 <p>كل الاتصالات بين التطبيق وخادمنا مشفّرة. يُحفظ دخول الضيف في سلسلة المفاتيح على جهازك، ولا يحفظ الخادم إلا كلمة مرور مشفّرة. الخادم، لا التطبيق، هو من يحدد نتائج المباريات والنقاط. لا يصل إلى خادم الإنتاج إلا المطوّر، وهذا الوصول محمي بالتحقق متعدد العوامل.</p>
+<p>إذا حدث اختراق للبيانات قد يعرّضك للخطر، فسنبلغ الجهات المختصة واللاعبين المتأثرين كما يطلب القانون، بما في ذلك إبلاغ الجهة المختصة خلال 72 ساعة حيث تسري اللائحة العامة لحماية البيانات في الاتحاد الأوروبي أو المملكة المتحدة. ولأننا لا نملك وسيلة تواصل مع الضيوف، سنخبرك على هذا الموقع، وداخل التطبيق حيث أمكن. وللإبلاغ عن مشكلة أمنية، راسلنا (القسم 11).</p>
 
 <h2 id="changes">10. التغييرات على هذه السياسة</h2>
 <p>إذا غيّرنا هذه السياسة، سنحدّث التاريخ في أعلاها. وإذا أثّر التغيير على ما نجمعه أو طريقة استخدامه، سنخبرك داخل التطبيق أولًا.</p>
 
 <h2 id="contact">11. التواصل</h2>
 {CONTACT_AR}
+<h3 id="eu">التواصل في الاتحاد الأوروبي والمملكة المتحدة</h3>
+<p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، أو كنت جهة لحماية البيانات هناك، فتواصل مع <strong>Unveiled FC</strong> على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a> في كل ما يخص البيانات الشخصية. ليس لدينا مكتب في الاتحاد الأوروبي أو المملكة المتحدة.</p>
 """),
 }
 
@@ -274,13 +304,14 @@ PAGES["terms/"] = {
 <p>We may change, pause or stop the app or any part of it. We will try to keep it running, but we cannot promise it will always be available or free of errors. We may update these terms; if a change is significant, we will tell you in the app first.</p>
 
 <h2 id="liability">9. Our responsibility</h2>
-<p>The app is provided “as is”. To the extent the law allows, we are not liable for indirect or consequential losses, or for loss of game data. Nothing in these terms limits rights you have under consumer protection laws that cannot be waived.</p>
+<p>The app is provided “as is”. To the extent the law allows, we are not liable for indirect or consequential losses, or for loss of game data. Nothing in these terms limits liability that the law does not let us limit, such as for fraud or for death or injury caused by negligence.</p>
+<p>You keep every right that the consumer protection law of the country where you live gives you and that cannot be waived. If you are a consumer in the European Union or the United Kingdom, you can also bring a claim in the courts where you live.</p>
 
 <h2 id="ending">10. Ending</h2>
 <p>You can stop using the app and delete your account any time (<a href="../delete-account/">how</a>). These terms then end, except the sections that by their nature continue.</p>
 
 <h2 id="apple">11. Apple</h2>
-<p>These terms are between you and us, not Apple. Apple is not responsible for the app or its content, has no duty to provide maintenance or support for it, and is not responsible for any claims about it, including product liability, legal compliance or intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you. You confirm that you are not in a country under a U.S. Government embargo and are not on any U.S. Government list of prohibited or restricted parties.</p>
+<p>We give you a personal, non-transferable licence to use the app on any Apple device that you own or control, as Apple’s App Store usage rules allow. These terms are between you and us, not Apple. Apple is not responsible for the app or its content, has no duty to provide maintenance or support for it, and is not responsible for any claims about it, including product liability, legal compliance or intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you. You confirm that you are not in a country under a U.S. Government embargo and are not on any U.S. Government list of prohibited or restricted parties.</p>
 
 <h2 id="contact">12. Contact</h2>
 {CONTACT_EN}
@@ -320,13 +351,14 @@ PAGES["terms/"] = {
 <p>قد نغيّر التطبيق أو أي جزء منه، أو نوقفه مؤقتًا أو نهائيًا. سنحاول إبقاءه متاحًا، لكن لا نضمن أن يكون متاحًا دائمًا أو خاليًا من الأخطاء. قد نحدّث هذه الشروط، وإذا كان التغيير جوهريًا فسنخبرك داخل التطبيق أولًا.</p>
 
 <h2 id="liability">9. مسؤوليتنا</h2>
-<p>يُقدَّم التطبيق «كما هو». وبالقدر الذي يسمح به القانون، لسنا مسؤولين عن الخسائر غير المباشرة أو التبعية، ولا عن فقدان بيانات اللعب. لا شيء في هذه الشروط يحدّ من حقوقك بموجب قوانين حماية المستهلك التي لا يجوز التنازل عنها.</p>
+<p>يُقدَّم التطبيق «كما هو». وبالقدر الذي يسمح به القانون، لسنا مسؤولين عن الخسائر غير المباشرة أو التبعية، ولا عن فقدان بيانات اللعب. ولا شيء في هذه الشروط يحدّ من مسؤولية لا يسمح القانون بالحد منها، مثل المسؤولية عن الاحتيال أو عن الوفاة أو الإصابة بسبب الإهمال.</p>
+<p>تحتفظ بكل حق يمنحك إياه قانون حماية المستهلك في البلد الذي تعيش فيه ولا يجوز التنازل عنه. وإذا كنت مستهلكًا في الاتحاد الأوروبي أو المملكة المتحدة، يمكنك أيضًا رفع دعوى أمام محاكم المكان الذي تعيش فيه.</p>
 
 <h2 id="ending">10. الإنهاء</h2>
 <p>يمكنك التوقف عن استخدام التطبيق وحذف حسابك متى شئت (<a href="../delete-account/">الطريقة</a>). وتنتهي هذه الشروط حينها، إلا الأقسام التي تستمر بطبيعتها.</p>
 
 <h2 id="apple">11. Apple</h2>
-<p>هذه الشروط بينك وبيننا، لا بينك وبين Apple. Apple غير مسؤولة عن التطبيق أو محتواه، ولا يلزمها تقديم صيانة أو دعم له، وليست مسؤولة عن أي مطالبات تتعلق به، بما فيها مطالبات مسؤولية المنتج أو الامتثال للقانون أو الملكية الفكرية. Apple وشركاتها التابعة مستفيدون من هذه الشروط بصفتهم طرفًا ثالثًا، ويحق لهم إنفاذها تجاهك. وتؤكد أنك لست في بلد خاضع لحظر من حكومة الولايات المتحدة، ولست مدرجًا في أي قائمة لدى حكومة الولايات المتحدة للأطراف المحظورة أو المقيّدة.</p>
+<p>نمنحك ترخيصًا شخصيًا غير قابل للتحويل لاستخدام التطبيق على أي جهاز Apple تملكه أو تتحكم فيه، وفق ما تسمح به قواعد استخدام App Store. هذه الشروط بينك وبيننا، لا بينك وبين Apple. Apple غير مسؤولة عن التطبيق أو محتواه، ولا يلزمها تقديم صيانة أو دعم له، وليست مسؤولة عن أي مطالبات تتعلق به، بما فيها مطالبات مسؤولية المنتج أو الامتثال للقانون أو الملكية الفكرية. Apple وشركاتها التابعة مستفيدون من هذه الشروط بصفتهم طرفًا ثالثًا، ويحق لهم إنفاذها تجاهك. وتؤكد أنك لست في بلد خاضع لحظر من حكومة الولايات المتحدة، ولست مدرجًا في أي قائمة لدى حكومة الولايات المتحدة للأطراف المحظورة أو المقيّدة.</p>
 
 <h2 id="contact">12. التواصل</h2>
 {CONTACT_AR}
