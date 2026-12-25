@@ -487,6 +487,8 @@ STATIC = {
 </body>
 </html>
 """,
+    # AdMob authorized sellers (owner, 2026-12-25): the publisher ID is public by design.
+    "app-ads.txt": "google.com, pub-9636542952647268, DIRECT, f08c47fec0942fa0\n",
     # Universal links: only the shared game links open the app; every other page stays on the web.
     ".well-known/apple-app-site-association": json.dumps({"applinks": {"details": [{
         "appIDs": ["5KD3Y8GZ77.com.iNoor.Unveiled-FC"],
