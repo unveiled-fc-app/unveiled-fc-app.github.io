@@ -5,8 +5,8 @@ import sys
 
 OUT = sys.argv[1]
 BASE = "https://unveiled-fc-app.github.io/"
-DATE_EN = "24 December 2026"
-DATE_AR = "24 ديسمبر 2026"
+DATE_EN = "25 December 2026"
+DATE_AR = "25 ديسمبر 2026"
 
 EMAIL = "unveiledfc@gmail.com"
 CONTACT_EN = f'<p>Email us at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
@@ -24,7 +24,7 @@ PAGES[""] = {
     "en": ("Unveiled FC", "Legal and support pages for Unveiled FC, the football guessing game.", f"""
 <section class="hero">
 <h1>Unveiled FC</h1>
-<p class="lead">A football guessing game for iPhone and iPad, in English and Arabic. Name the footballer from their clubs in <strong>Footsteps</strong>, or from three clues in <strong>Unmask</strong>.</p>
+<p class="lead">A football guessing game for iPhone and iPad, in English and Arabic. Name the footballer from their clubs in <strong>Footsteps</strong>, or from three clues in <strong>Who am I?</strong></p>
 </section>
 <ul class="links">
 <li><a href="privacy/">Privacy Policy</a>: what the app keeps, why, and how to delete it.</li>
@@ -221,7 +221,7 @@ PAGES["terms/"] = {
 <p>The app signs you in as a guest with a random username and password kept on your device. Your games belong to that guest. If you lose or reset your device, or sign out, you may lose access to your games, and we cannot recover them because we do not know who you are.</p>
 
 <h2 id="play">3. The game</h2>
-<p>Unveiled FC has two games, Footsteps and Unmask, with solo matches and a daily puzzle for each. Our server decides every result, score and limit. Free players can start a limited number of games each day and see ads.</p>
+<p>Unveiled FC has two games, Footsteps and “Who am I?”, with solo matches and a daily puzzle for each. Our server decides every result, score and limit. Free players can start a limited number of games each day and see ads.</p>
 
 <h2 id="no-gambling">4. No gambling, no money prizes</h2>
 <p>Unveiled FC has no betting, no wagers and no prizes of money or anything of monetary value. Nothing in the app is random: there are no loot boxes, spins or mystery rewards. Points, results and rewards have no cash value and cannot be sold, traded or exchanged.</p>
@@ -300,7 +300,7 @@ PAGES["support/"] = {
 <h2 id="play">How to play</h2>
 <ul>
 <li><strong>Footsteps:</strong> a footballer’s clubs appear one at a time, first to last. You have two guesses. Name them before the last club for 2 points, or after it for 1.</li>
-<li><strong>Unmask:</strong> three clues appear, from hard to easy. You have two guesses. Name the player on clue 1, 2 or 3 for 3, 2 or 1 points.</li>
+<li><strong>Who am I?</strong> Three clues appear, from hard to easy. You have two guesses. Name the player on clue 1, 2 or 3 for 3, 2 or 1 points.</li>
 <li>Each game has a <strong>daily puzzle</strong>, the same for everyone, with a result you can share without spoilers.</li>
 </ul>
 <h2 id="faq">Common questions</h2>
@@ -473,7 +473,7 @@ STATIC = {
 <main id="main" class="wrap">
 <section class="hero">
 <h1>Unveiled FC</h1>
-<p class="lead">A football guessing game for iPhone and iPad, in English and Arabic. Name the footballer from their clubs in <strong>Footsteps</strong>, or from three clues in <strong>Unmask</strong>.</p>
+<p class="lead">A football guessing game for iPhone and iPad, in English and Arabic. Name the footballer from their clubs in <strong>Footsteps</strong>, or from three clues in <strong>Who am I?</strong></p>
 <p>Unveiled FC is coming soon to the App Store. Once it is installed, links like this one open in the app.</p>
 <p><a href="/">About Unveiled FC</a></p>
 </section>
