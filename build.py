@@ -58,10 +58,11 @@ PAGES["privacy/"] = {
 <h2>The short version</h2>
 <ul>
 <li>You play as a <strong>guest</strong>. The app makes a random username and password for you. We never ask for your name, email, phone number or birth date.</li>
-<li>We keep whether you are 18 or over, your app language and your games. That is all.</li>
+<li>We keep whether you are 18 or over, your app language, and your games with the scores, ratings and progress that come from them.</li>
+<li>In friend rooms and ranked, other players see your scores but <strong>never a name</strong>. There is no chat.</li>
 <li>Your nickname, kit and settings stay <strong>on your device</strong>.</li>
 <li>Ads are <strong>never personalised</strong>. We do not track you across apps and the app never asks for permission to track.</li>
-<li>No analytics tools. No selling or sharing of your data.</li>
+<li>No analytics tools. We never sell your data.</li>
 <li>Delete your account any time in the app: <strong>Settings › Account › Delete account</strong>.</li>
 </ul>
 </div>
@@ -73,14 +74,27 @@ PAGES["privacy/"] = {
 <tr><th scope="row">Guest sign-in</th><td>A random username and password the app creates, so the server knows which games are yours. We store the password only in scrambled (hashed) form.</td><td>Your device (Keychain) and our server</td></tr>
 <tr><th scope="row">Age group</th><td>Whether you are 18 or over, so the app can treat players under 18 appropriately. We never keep your birth date or exact age.</td><td>Our server</td></tr>
 <tr><th scope="row">App language</th><td>English or Arabic, so clues and names arrive in your language.</td><td>Our server</td></tr>
-<tr><th scope="row">Your games</th><td>Matches, rounds, guesses, points, daily puzzle results, statistics, how many free games you started today, and when each happened. The server uses them to run each game fairly, show your history and statistics, and apply the daily free-game limit.</td><td>Our server</td></tr>
+<tr><th scope="row">Your games</th><td>Matches (solo, daily, friend room and ranked), rounds, guesses, points, daily puzzle results, statistics, how many free and ranked games you started today, and when each happened. The server uses them to run each game fairly, show your history and statistics, and apply the daily limits.</td><td>Our server</td></tr>
+<tr><th scope="row">Progress</th><td>Experience points, level, badges, the footballers you have named, daily streaks and weekly missions, worked out from your games. The server keeps them even while the app does not show them yet, so your progress is there when it does.</td><td>Our server</td></tr>
+<tr><th scope="row">Friend rooms</th><td>The room’s code and settings, who is in it, each player’s seat number and who the host is, so friends can play the same match. The room is deleted when everyone leaves or nothing happens for a while. Its matches stay with your games.</td><td>Our server</td></tr>
+<tr><th scope="row">Ranked</th><td>For each game and monthly season: your rating, placement matches, wins and matches played, used to find you a fair rival and to build the leaderboard. While you search for a rival, we also keep your place in the queue.</td><td>Our server</td></tr>
+<tr><th scope="row">Connection status</th><td>In a room or ranked, when the app last contacted us and whether you are away, so a match does not wait for someone who has left. The time of last contact is deleted shortly after you leave.</td><td>Our server</td></tr>
+<tr><th scope="row">App check and sign-in limits</th><td>To stop floods of fake accounts, the server may use Apple’s App Attest to check that a sign-in comes from a genuine copy of the app. It checks a one-time key and certificate and does not store them. A random code for the check is deleted within minutes, and we keep only daily totals of the results. The server also limits sign-ins from the same internet address: our database keeps a group number shared by very many addresses, not the address itself.</td><td>Our server</td></tr>
 <tr><th scope="row">Extra-game codes</th><td>If the app offers an extra game for watching an ad, it uses a single-use code. Google confirms to our server that the ad finished. The code names no one.</td><td>Our server</td></tr>
 <tr><th scope="row">Nickname, kit and settings</th><td>Your nickname, kit colours, game settings, appearance and reminder time.</td><td>Your device only, never sent to us</td></tr>
 </tbody>
 </table></div>
 
+<h3 id="others">What other players see</h3>
+<ul>
+<li><strong>In a friend room:</strong> your seat number (such as “Player 3”), whether you are the host, your score, rounds won, guesses left, and whether you are away.</li>
+<li><strong>In a ranked match:</strong> you appear as “Rival”, with your division, score, guesses left, and whether you are away or left the match.</li>
+<li><strong>On the leaderboard:</strong> your position, division and rating. You appear as “Player”, without a name.</li>
+</ul>
+<p>Other players never see your nickname or what you guessed, though in a live match they see who won each round. Players cannot send each other messages in the app. A room invite contains only the room’s code, and you choose who gets it.</p>
+
 <h2 id="not">2. What we do not collect</h2>
-<p>No real name, email, phone number, birth date, contacts, photos or precise location. No advertising identifier (IDFA): the app never asks for permission to track. No analytics or tracking tools. We do not sell or share your data, and we do not use it for advertising profiles.</p>
+<p>No real name, email, phone number, birth date, contacts, photos or precise location. No advertising identifier (IDFA): the app never asks for permission to track. No analytics or tracking tools. We do not sell your data or use it for advertising profiles. Only the providers in section 4 handle it for us, and other players see only what section 1 lists.</p>
 
 <h2 id="ads">3. Ads</h2>
 <p>The free version shows ads from <strong>Google AdMob</strong>. Every ad request asks for <strong>non-personalised ads</strong>, so ads are not based on your past behaviour. To show and count ads, limit how often you see the same one and prevent fraud, Google may use an identifier that is not the advertising ID and a rough location worked out from your internet connection. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
@@ -90,7 +104,8 @@ PAGES["privacy/"] = {
 <ul>
 <li><strong>Convex</strong> (Convex, Inc., United States) runs our server and database. Your data is stored in the European Union (Ireland).</li>
 <li><strong>Google</strong> (Google LLC and Google Ireland Ltd) shows ads, as described in section 3.</li>
-<li><strong>Apple</strong> distributes the app. If you chose to share analytics with app developers in your iPhone or iPad settings, Apple sends us anonymous crash reports. You can turn this off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</li>
+<li><strong>Apple</strong> distributes the app and provides App Attest, the check described in section 1. If the check is not available on your device, you can still play. If you chose to share analytics with app developers in your iPhone or iPad settings, Apple sends us anonymous crash reports. You can turn this off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</li>
+<li><strong>GitHub</strong> (GitHub, Inc., United States) hosts this website, including the page a shared link or room invite opens when the app is not installed. GitHub logs visitors’ internet addresses for security. We do not see those logs.</li>
 </ul>
 <p>Daily reminders are scheduled on your device. No push notification token is sent to us.</p>
 <p>These providers handle data under their own data processing terms. Where data leaves your country, those terms include the safeguards the law requires, such as the European Commission’s standard contractual clauses.</p>
@@ -98,8 +113,8 @@ PAGES["privacy/"] = {
 <h2 id="bases">5. Legal bases</h2>
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
 <ul>
-<li><strong>providing the service you asked for</strong>: your guest sign-in, language and games;</li>
-<li><strong>legitimate interests</strong>: keeping the game fair and secure, preventing abuse, and fixing crashes;</li>
+<li><strong>providing the service you asked for</strong>: your guest sign-in, language, games, progress, friend rooms and ranked;</li>
+<li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, and fixing crashes;</li>
 <li><strong>consent</strong> for ads where the law requires it, which you can withdraw any time (section 3).</li>
 </ul>
 
@@ -107,13 +122,13 @@ PAGES["privacy/"] = {
 <p>We keep your data until you delete your account. To delete it, open the app and go to <strong>Settings › Account › Delete account</strong> (see <a href="../delete-account/">Delete your account</a>).</p>
 <ul>
 <li>Your sign-in and profile are deleted immediately.</li>
-<li>Your games, results and statistics are deleted within 30 days.</li>
-<li>Only the scrambled copy of the random guest password may remain. It can no longer be linked to you or to any game.</li>
+<li>Your games, results, statistics, ratings and progress are deleted within 30 days, and you leave the leaderboard.</li>
+<li>Two things may remain: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you.</li>
 </ul>
 <p>If you delete the app without deleting your account first, your games stay on our server, linked only to a random guest account that names no one.</p>
 
 <h2 id="children">7. Children</h2>
-<p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads.</p>
+<p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
 
 <h2 id="rights">8. Your rights</h2>
 <p>Depending on where you live, you may have the right to access, correct, delete or export your data, to object to or restrict how we use it, and to withdraw consent. You can delete your account and change your ad choices in the app yourself. For anything else, contact us (section 11). You can also complain to your data protection authority, for example SDAIA in Saudi Arabia, the authority in your EU country or the ICO in the United Kingdom.</p>
@@ -136,10 +151,11 @@ PAGES["privacy/"] = {
 <h2>باختصار</h2>
 <ul>
 <li>تلعب <strong>كضيف</strong>. ينشئ التطبيق لك اسم مستخدم وكلمة مرور عشوائيين. لا نطلب اسمك أو بريدك أو رقم هاتفك أو تاريخ ميلادك.</li>
-<li>نحفظ هل عمرك 18 سنة أو أكثر، ولغة التطبيق، ومبارياتك. هذا كل شيء.</li>
+<li>نحفظ هل عمرك 18 سنة أو أكثر، ولغة التطبيق، ومبارياتك وما ينتج عنها من نقاط وتصنيف وتقدّم.</li>
+<li>في غرف الأصدقاء ومباريات التصنيف، يرى اللاعبون الآخرون نقاطك، <strong>ولا يرون أي اسم أبدًا</strong>. ولا توجد محادثة.</li>
 <li>لقبك وقميصك وإعداداتك تبقى <strong>على جهازك</strong>.</li>
 <li>الإعلانات <strong>غير مخصّصة أبدًا</strong>. لا نتتبعك عبر التطبيقات، ولا يطلب التطبيق إذن التتبع.</li>
-<li>لا أدوات تحليلات. لا بيع لبياناتك ولا مشاركة لها.</li>
+<li>لا أدوات تحليلات. لا نبيع بياناتك أبدًا.</li>
 <li>احذف حسابك متى شئت من التطبيق: <strong>الإعدادات › الحساب › حذف الحساب</strong>.</li>
 </ul>
 </div>
@@ -151,14 +167,27 @@ PAGES["privacy/"] = {
 <tr><th scope="row">دخول الضيف</th><td>اسم مستخدم وكلمة مرور عشوائيان ينشئهما التطبيق، ليعرف الخادم أي المباريات لك. نحفظ كلمة المرور مشفّرة تشفيرًا أحادي الاتجاه فقط.</td><td>جهازك (سلسلة المفاتيح) وخادمنا</td></tr>
 <tr><th scope="row">الفئة العمرية</th><td>هل عمرك 18 سنة أو أكثر، ليتعامل التطبيق مع اللاعبين دون 18 بما يناسبهم. لا نحفظ تاريخ ميلادك ولا عمرك بالضبط.</td><td>خادمنا</td></tr>
 <tr><th scope="row">لغة التطبيق</th><td>العربية أو الإنجليزية، لتصلك التلميحات والأسماء بلغتك.</td><td>خادمنا</td></tr>
-<tr><th scope="row">مبارياتك</th><td>المباريات والجولات والتخمينات والنقاط ونتائج اللغز اليومي والإحصاءات، وعدد المباريات المجانية التي بدأتها اليوم، ووقت كل منها. يستخدمها الخادم ليدير كل مباراة بعدل، ويعرض سجلك وإحصاءاتك، ويطبّق حد المباريات المجانية اليومي.</td><td>خادمنا</td></tr>
+<tr><th scope="row">مبارياتك</th><td>المباريات (الفردية واليومية وغرف الأصدقاء والتصنيف) والجولات والتخمينات والنقاط ونتائج اللغز اليومي والإحصاءات، وعدد المباريات المجانية ومباريات التصنيف التي بدأتها اليوم، ووقت كل منها. يستخدمها الخادم ليدير كل مباراة بعدل، ويعرض سجلك وإحصاءاتك، ويطبّق الحدود اليومية.</td><td>خادمنا</td></tr>
+<tr><th scope="row">التقدّم</th><td>نقاط الخبرة والمستوى والشارات واللاعبون الذين عرفتهم وسلسلة الأيام المتتالية والمهام الأسبوعية، وكلها محسوبة من مبارياتك. يحفظها الخادم حتى إن لم يعرضها التطبيق بعد، لتجد تقدّمك حين يعرضها.</td><td>خادمنا</td></tr>
+<tr><th scope="row">غرف الأصدقاء</th><td>رمز الغرفة وإعداداتها، ومن فيها، ورقم مقعد كل لاعب، ومن المضيف، ليلعب الأصدقاء المباراة نفسها. تُحذف الغرفة عندما يغادرها الجميع أو يطول توقفها. وتبقى مبارياتها ضمن مبارياتك.</td><td>خادمنا</td></tr>
+<tr><th scope="row">مباريات التصنيف</th><td>لكل لعبة وكل موسم شهري: نقاط تصنيفك والمباريات التمهيدية وانتصاراتك وعدد مبارياتك، لنجد لك منافسًا مناسبًا ونبني لوحة الترتيب. وأثناء البحث عن منافس، نحفظ أيضًا مكانك في قائمة الانتظار.</td><td>خادمنا</td></tr>
+<tr><th scope="row">حالة الاتصال</th><td>في الغرف ومباريات التصنيف: آخر وقت اتصل فيه التطبيق بنا، وهل أنت غائب، كي لا تنتظر المباراة من غادرها. يُحذف وقت آخر اتصال بعد مغادرتك بقليل.</td><td>خادمنا</td></tr>
+<tr><th scope="row">فحص التطبيق وحدود الدخول</th><td>لمنع سيل الحسابات الوهمية، قد يستخدم الخادم خدمة App Attest من Apple للتأكد من أن الدخول يأتي من نسخة أصلية من التطبيق. يفحص الخادم مفتاحًا وشهادة يُستخدمان مرة واحدة ولا يحفظهما. ويُحذف الرمز العشوائي الخاص بالفحص خلال دقائق، ولا نحفظ إلا أعدادًا يومية إجمالية للنتائج. ويحدّ الخادم أيضًا من مرات الدخول من عنوان الإنترنت نفسه: تحفظ قاعدة بياناتنا رقم مجموعة تشترك فيها عناوين كثيرة جدًا، لا العنوان نفسه.</td><td>خادمنا</td></tr>
 <tr><th scope="row">رموز المباراة الإضافية</th><td>إذا عرض التطبيق مباراة إضافية مقابل مشاهدة إعلان، فإنه يستخدم رمزًا صالحًا لمرة واحدة. تؤكد Google لخادمنا أن الإعلان انتهى. الرمز لا يحدد هوية أحد.</td><td>خادمنا</td></tr>
 <tr><th scope="row">اللقب والقميص والإعدادات</th><td>لقبك وألوان قميصك وإعدادات اللعب والمظهر ووقت التذكير.</td><td>جهازك فقط، ولا تُرسل إلينا</td></tr>
 </tbody>
 </table></div>
 
+<h3 id="others">ما يراه اللاعبون الآخرون</h3>
+<ul>
+<li><strong>في غرفة الأصدقاء:</strong> رقم مقعدك (مثل «اللاعب 3»)، وهل أنت المضيف، ونقاطك، والجولات التي فزت بها، والتخمينات المتبقية لك، وهل أنت غائب.</li>
+<li><strong>في مباراة التصنيف:</strong> تظهر باسم «المنافس»، مع درجتك ونقاطك والتخمينات المتبقية لك، وهل أنت غائب أو غادرت المباراة.</li>
+<li><strong>في لوحة الترتيب:</strong> مركزك ودرجتك ونقاط تصنيفك. وتظهر باسم «لاعب» دون أي اسم.</li>
+</ul>
+<p>لا يرى اللاعبون الآخرون لقبك ولا تخميناتك أبدًا، لكنهم يرون في المباراة المباشرة من فاز بكل جولة. ولا يمكن للاعبين تبادل الرسائل داخل التطبيق. لا تحتوي دعوة الغرفة إلا على رمزها، وأنت من يختار من تصله.</p>
+
 <h2 id="not">2. ما لا نجمعه</h2>
-<p>لا اسم حقيقي ولا بريد إلكتروني ولا رقم هاتف ولا تاريخ ميلاد ولا جهات اتصال ولا صور ولا موقع دقيق. لا معرّف إعلانات (IDFA): لا يطلب التطبيق إذن التتبع أبدًا. لا أدوات تحليلات أو تتبع. لا نبيع بياناتك ولا نشاركها، ولا نستخدمها لبناء ملفات إعلانية.</p>
+<p>لا اسم حقيقي ولا بريد إلكتروني ولا رقم هاتف ولا تاريخ ميلاد ولا جهات اتصال ولا صور ولا موقع دقيق. لا معرّف إعلانات (IDFA): لا يطلب التطبيق إذن التتبع أبدًا. لا أدوات تحليلات أو تتبع. لا نبيع بياناتك ولا نستخدمها لبناء ملفات إعلانية. لا يتعامل معها نيابة عنا إلا المزوّدون المذكورون في القسم 4، ولا يرى اللاعبون الآخرون إلا ما يذكره القسم 1.</p>
 
 <h2 id="ads">3. الإعلانات</h2>
 <p>تعرض النسخة المجانية إعلانات من <strong>Google AdMob</strong>. كل طلب إعلان يطلب <strong>إعلانات غير مخصّصة</strong>، فلا تعتمد الإعلانات على سلوكك السابق. لعرض الإعلانات وعدّها، والحد من تكرار الإعلان نفسه، ومنع الاحتيال، قد تستخدم Google معرّفًا غير معرّف الإعلانات وموقعًا تقريبيًا يُستنتج من اتصالك بالإنترنت. اطّلع على <a href="https://policies.google.com/technologies/partner-sites?hl=ar">كيف تستخدم Google المعلومات من التطبيقات التي تستخدم خدماتها</a>.</p>
@@ -168,7 +197,8 @@ PAGES["privacy/"] = {
 <ul>
 <li><strong>Convex</strong> (شركة Convex, Inc. في الولايات المتحدة) تشغّل خادمنا وقاعدة بياناتنا. تُحفظ بياناتك في الاتحاد الأوروبي (أيرلندا).</li>
 <li><strong>Google</strong> (Google LLC وGoogle Ireland Ltd) تعرض الإعلانات كما في القسم 3.</li>
-<li><strong>Apple</strong> توزّع التطبيق. إذا اخترت مشاركة التحليلات مع مطوري التطبيقات في إعدادات جهازك، ترسل Apple إلينا تقارير أعطال مجهولة الهوية. يمكنك إيقاف ذلك من الإعدادات › الخصوصية والأمن › التحليلات والتحسينات.</li>
+<li><strong>Apple</strong> توزّع التطبيق وتقدّم خدمة App Attest، وهي الفحص الموضّح في القسم 1. إذا لم يتوفر الفحص على جهازك، يمكنك اللعب رغم ذلك. وإذا اخترت مشاركة التحليلات مع مطوري التطبيقات في إعدادات جهازك، ترسل Apple إلينا تقارير أعطال مجهولة الهوية. يمكنك إيقاف ذلك من الإعدادات › الخصوصية والأمن › التحليلات والتحسينات.</li>
+<li><strong>GitHub</strong> (شركة GitHub, Inc. في الولايات المتحدة) تستضيف هذا الموقع، ومنه الصفحة التي يفتحها رابط مشارَك أو دعوة غرفة حين لا يكون التطبيق مثبتًا. تسجّل GitHub عناوين الإنترنت للزوار لأغراض الأمان، ولا نطّلع على هذه السجلات.</li>
 </ul>
 <p>التذكيرات اليومية تُجدول على جهازك، ولا يُرسل إلينا أي رمز للإشعارات.</p>
 <p>يتعامل هؤلاء المزوّدون مع البيانات وفق شروط معالجة البيانات الخاصة بهم. وحين تنتقل البيانات خارج بلدك، تتضمن هذه الشروط الضمانات التي يطلبها القانون، مثل البنود التعاقدية القياسية للمفوضية الأوروبية.</p>
@@ -176,8 +206,8 @@ PAGES["privacy/"] = {
 <h2 id="bases">5. الأسس النظامية</h2>
 <p>حين تطلب قوانين مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، أو نظام حماية البيانات الشخصية في المملكة العربية السعودية، أساسًا نظاميًا، فإننا نعتمد على:</p>
 <ul>
-<li><strong>تقديم الخدمة التي طلبتها</strong>: دخول الضيف واللغة والمباريات؛</li>
-<li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة، ومنع إساءة الاستخدام، وإصلاح الأعطال؛</li>
+<li><strong>تقديم الخدمة التي طلبتها</strong>: دخول الضيف واللغة والمباريات والتقدّم وغرف الأصدقاء ومباريات التصنيف؛</li>
+<li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة (بما في ذلك فحص التطبيق وحدود الدخول وحالة الاتصال)، ومنع إساءة الاستخدام، وإصلاح الأعطال؛</li>
 <li><strong>الموافقة</strong> على الإعلانات حيث يشترطها القانون، ويمكنك سحبها متى شئت (القسم 3).</li>
 </ul>
 
@@ -185,13 +215,13 @@ PAGES["privacy/"] = {
 <p>نحفظ بياناتك حتى تحذف حسابك. لحذفه، افتح التطبيق واذهب إلى <strong>الإعدادات › الحساب › حذف الحساب</strong> (انظر <a href="../delete-account/">حذف حسابك</a>).</p>
 <ul>
 <li>يُحذف دخولك وملفك فورًا.</li>
-<li>تُحذف مبارياتك ونتائجك وإحصاءاتك خلال 30 يومًا.</li>
-<li>قد تبقى النسخة المشفّرة فقط من كلمة مرور الضيف العشوائية، ولا يمكن ربطها بك ولا بأي مباراة.</li>
+<li>تُحذف مبارياتك ونتائجك وإحصاءاتك ونقاط تصنيفك وتقدّمك خلال 30 يومًا، وتخرج من لوحة الترتيب.</li>
+<li>قد يبقى أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك.</li>
 </ul>
 <p>إذا حذفت التطبيق دون حذف حسابك أولًا، تبقى مبارياتك على خادمنا مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد.</p>
 
 <h2 id="children">7. الأطفال</h2>
-<p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة.</p>
+<p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
 
 <h2 id="rights">8. حقوقك</h2>
 <p>بحسب مكان إقامتك، قد يحق لك الاطلاع على بياناتك وتصحيحها وحذفها والحصول على نسخة منها، والاعتراض على استخدامها أو تقييده، وسحب موافقتك. يمكنك بنفسك حذف حسابك وتغيير خيارات الإعلانات من التطبيق. ولأي طلب آخر، تواصل معنا (القسم 11). ويمكنك أيضًا تقديم شكوى إلى جهة حماية البيانات في بلدك، مثل الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) في المملكة العربية السعودية.</p>
@@ -218,16 +248,21 @@ PAGES["terms/"] = {
 <p>You must be 13 or older. If you are under the age of majority where you live, a parent or guardian must agree to these terms for you.</p>
 
 <h2 id="account">2. Your guest account</h2>
-<p>The app signs you in as a guest with a random username and password kept on your device. Your games belong to that guest. If you lose or reset your device, or sign out, you may lose access to your games, and we cannot recover them because we do not know who you are.</p>
+<p>The app signs you in as a guest with a random username and password kept on your device. Your games belong to that guest. If you lose or reset your device, or sign out, you may lose access to your games, ratings and progress, and we cannot recover them because we do not know who you are.</p>
 
 <h2 id="play">3. The game</h2>
-<p>Unveiled FC has two games, Footsteps and “Who am I?”, with solo matches and a daily puzzle for each. Our server decides every result, score and limit. Free players can start a limited number of games each day and see ads.</p>
+<p>Unveiled FC has two games, Footsteps and “Who am I?”, with solo matches, a daily puzzle, friend rooms and ranked matches for each. Our server decides every result, score, rating and limit. Free players can start a limited number of solo and ranked games each day and see ads.</p>
+<ul>
+<li><strong>Friend rooms:</strong> anyone who has a room’s code can join while there is space, so share it only with people you want to play with.</li>
+<li><strong>Ranked:</strong> you play one rival, and the result changes your rating for that monthly season. Leaving a match, or losing your connection for too long, can count as a loss. Repeat matches against the same rival may not change your rating.</li>
+<li>Friend rooms or ranked may be closed at times.</li>
+</ul>
 
 <h2 id="no-gambling">4. No gambling, no money prizes</h2>
-<p>Unveiled FC has no betting, no wagers and no prizes of money or anything of monetary value. Nothing in the app is random: there are no loot boxes, spins or mystery rewards. Points, results and rewards have no cash value and cannot be sold, traded or exchanged.</p>
+<p>Unveiled FC has no betting, no wagers and no prizes of money or anything of monetary value. Nothing in the app is random: there are no loot boxes, spins or mystery rewards. Points, results, ratings, divisions and rewards have no cash value and cannot be sold, traded or exchanged.</p>
 
 <h2 id="fair">5. Fair play</h2>
-<p>Do not cheat, use bots, scripts or automated tools, interfere with the app or our server, exploit bugs, reverse engineer the app except where the law allows it, or use the app to break the law. We may suspend or end access for anyone who does.</p>
+<p>Do not cheat, use bots, scripts or automated tools, interfere with the app or our server, exploit bugs, use a modified copy of the app, lose on purpose or arrange results in ranked, reverse engineer the app except where the law allows it, or use the app to break the law. We may suspend or end access for anyone who does.</p>
 
 <h2 id="content">6. Content and trademarks</h2>
 <p>Footballer and club names, and facts about careers, are used only to identify them in the game. Unveiled FC is not affiliated with, sponsored by or endorsed by any player, club, league or federation, and their names and marks belong to their owners. The puzzles, clues, design and software of the app belong to us. You may share your daily results using the app’s share feature.</p>
@@ -259,16 +294,21 @@ PAGES["terms/"] = {
 <p>يجب أن يكون عمرك 13 سنة أو أكثر. وإذا كنت دون سن الرشد في بلدك، فيجب أن يوافق أحد والديك أو وليّك على هذه الشروط نيابة عنك.</p>
 
 <h2 id="account">2. حساب الضيف</h2>
-<p>يسجّل التطبيق دخولك كضيف باسم مستخدم وكلمة مرور عشوائيين محفوظين على جهازك، ومبارياتك تتبع هذا الضيف. إذا فقدت جهازك أو أعدت ضبطه أو سجّلت الخروج، فقد تفقد الوصول إلى مبارياتك، ولا يمكننا استعادتها لأننا لا نعرف هويتك.</p>
+<p>يسجّل التطبيق دخولك كضيف باسم مستخدم وكلمة مرور عشوائيين محفوظين على جهازك، ومبارياتك تتبع هذا الضيف. إذا فقدت جهازك أو أعدت ضبطه أو سجّلت الخروج، فقد تفقد الوصول إلى مبارياتك ونقاط تصنيفك وتقدّمك، ولا يمكننا استعادتها لأننا لا نعرف هويتك.</p>
 
 <h2 id="play">3. اللعبة</h2>
-<p>في لاعب الظل لعبتان، مشوار نجم واكتشف النجم، ولكل منهما مباريات فردية ولغز يومي. خادمنا هو من يحدد كل نتيجة ونقطة وحد. يبدأ اللاعب المجاني عددًا محدودًا من المباريات كل يوم ويرى إعلانات.</p>
+<p>في لاعب الظل لعبتان، مشوار نجم واكتشف النجم، ولكل منهما مباريات فردية ولغز يومي وغرف أصدقاء ومباريات تصنيف. خادمنا هو من يحدد كل نتيجة ونقطة وتصنيف وحد. يبدأ اللاعب المجاني عددًا محدودًا من المباريات الفردية ومباريات التصنيف كل يوم ويرى إعلانات.</p>
+<ul>
+<li><strong>غرف الأصدقاء:</strong> يمكن لأي شخص لديه رمز الغرفة أن ينضم إليها ما دام فيها مكان، فلا تشاركه إلا مع من تريد اللعب معهم.</li>
+<li><strong>مباريات التصنيف:</strong> تلعب ضد منافس واحد، وتغيّر النتيجة نقاط تصنيفك في ذلك الموسم الشهري. قد تُحتسب مغادرة المباراة أو انقطاع اتصالك مدة طويلة خسارة. وقد لا تغيّر المباريات المتكررة ضد المنافس نفسه نقاط تصنيفك.</li>
+<li>قد تُغلق غرف الأصدقاء أو مباريات التصنيف في بعض الأوقات.</li>
+</ul>
 
 <h2 id="no-gambling">4. لا مقامرة ولا جوائز مالية</h2>
-<p>لا يوجد في لاعب الظل رهان ولا مراهنة ولا جوائز نقدية أو ذات قيمة مالية. لا شيء في التطبيق عشوائي: لا صناديق غنائم ولا عجلات حظ ولا مكافآت غامضة. النقاط والنتائج والمكافآت لا قيمة نقدية لها، ولا يجوز بيعها أو تداولها أو استبدالها.</p>
+<p>لا يوجد في لاعب الظل رهان ولا مراهنة ولا جوائز نقدية أو ذات قيمة مالية. لا شيء في التطبيق عشوائي: لا صناديق غنائم ولا عجلات حظ ولا مكافآت غامضة. النقاط والنتائج والتصنيفات والدرجات والمكافآت لا قيمة نقدية لها، ولا يجوز بيعها أو تداولها أو استبدالها.</p>
 
 <h2 id="fair">5. اللعب النظيف</h2>
-<p>لا تغش، ولا تستخدم برامج آلية أو نصوصًا برمجية أو أدوات تلقائية، ولا تعبث بالتطبيق أو بخادمنا، ولا تستغل الأخطاء، ولا تفكك التطبيق إلا حيث يسمح القانون، ولا تستخدمه لمخالفة القانون. قد نوقف أو ننهي وصول من يفعل ذلك.</p>
+<p>لا تغش، ولا تستخدم برامج آلية أو نصوصًا برمجية أو أدوات تلقائية، ولا تعبث بالتطبيق أو بخادمنا، ولا تستغل الأخطاء، ولا تستخدم نسخة معدّلة من التطبيق، ولا تتعمّد الخسارة أو تتفق على النتائج في مباريات التصنيف، ولا تفكك التطبيق إلا حيث يسمح القانون، ولا تستخدمه لمخالفة القانون. قد نوقف أو ننهي وصول من يفعل ذلك.</p>
 
 <h2 id="content">6. المحتوى والعلامات التجارية</h2>
 <p>تُستخدم أسماء اللاعبين والأندية وحقائق مسيرتهم فقط للتعريف بهم في اللعبة. لاعب الظل غير تابع لأي لاعب أو نادٍ أو دوري أو اتحاد، ولا يرعاه أو يعتمده أي منهم، وأسماؤهم وعلاماتهم ملك لأصحابها. الألغاز والتلميحات والتصميم والبرمجيات في التطبيق ملك لنا. يمكنك مشاركة نتائجك اليومية بميزة المشاركة في التطبيق.</p>
@@ -354,10 +394,10 @@ PAGES["delete-account/"] = {
 <h2 id="what">What is deleted</h2>
 <ul>
 <li>Your sign-in and profile (age group and language): immediately.</li>
-<li>Your games, daily results and statistics: within 30 days.</li>
+<li>Your games, daily results, statistics, ratings and progress: within 30 days.</li>
 <li>Your nickname, kit and settings on the device: when you delete the app.</li>
 </ul>
-<p>Only the scrambled copy of the random guest password may remain on our server. It can no longer be linked to you or to any game. Deleting cannot be undone.</p>
+<p>Two things may remain on our server: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you. Deleting cannot be undone.</p>
 <h2 id="no-app">If you no longer have the app</h2>
 <p>Your games are linked only to a random guest account that names no one. Because we do not know who you are, we cannot find that account without the device it was made on. Reinstall the app on the same device to delete it, or contact us.</p>
 {CONTACT_EN}
@@ -373,10 +413,10 @@ PAGES["delete-account/"] = {
 <h2 id="what">ما الذي يُحذف</h2>
 <ul>
 <li>دخولك وملفك (الفئة العمرية واللغة): فورًا.</li>
-<li>مبارياتك ونتائجك اليومية وإحصاءاتك: خلال 30 يومًا.</li>
+<li>مبارياتك ونتائجك اليومية وإحصاءاتك ونقاط تصنيفك وتقدّمك: خلال 30 يومًا.</li>
 <li>لقبك وقميصك وإعداداتك على الجهاز: عند حذف التطبيق.</li>
 </ul>
-<p>قد تبقى على خادمنا النسخة المشفّرة فقط من كلمة مرور الضيف العشوائية، ولا يمكن ربطها بك ولا بأي مباراة. لا يمكن التراجع عن الحذف.</p>
+<p>قد يبقى على خادمنا أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك. لا يمكن التراجع عن الحذف.</p>
 <h2 id="no-app">إذا لم يعد التطبيق لديك</h2>
 <p>مبارياتك مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد. ولأننا لا نعرف هويتك، لا يمكننا العثور على هذا الحساب دون الجهاز الذي أُنشئ عليه. أعد تثبيت التطبيق على الجهاز نفسه لحذفه، أو تواصل معنا.</p>
 {CONTACT_AR}
