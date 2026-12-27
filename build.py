@@ -9,8 +9,8 @@ DATE_EN = "27 December 2026"
 DATE_AR = "27 ديسمبر 2026"
 
 EMAIL = "unveiledfc@gmail.com"
-CONTACT_EN = f'<p>For any issue or question, email <strong>Noor El-Din Walid</strong>, who publishes Unveiled FC, at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
-CONTACT_AR = f'<p>لأي مشكلة أو سؤال، راسل <strong>نور الدين وليد</strong>، ناشر لاعب الظل، على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a>. إذا راسلتنا، نستخدم بريدك ورسالتك للرد عليك فقط، ونحذفهما بعد إنهاء طلبك.</p>'
+CONTACT_EN = f'<p>For any issue or question, email us at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
+CONTACT_AR = f'<p>لأي مشكلة أو سؤال، راسلنا على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a>. إذا راسلتنا، نستخدم بريدك ورسالتك للرد عليك فقط، ونحذفهما بعد إنهاء طلبك.</p>'
 
 NAV = {
     "en": [("", "Home"), ("privacy/", "Privacy Policy"), ("terms/", "Terms of Use"), ("support/", "Support")],
@@ -167,7 +167,7 @@ PAGES["privacy/"] = {
 <h2 id="contact">11. Contact</h2>
 {CONTACT_EN}
 <h3 id="eu">If you are in the EU or the UK</h3>
-<p>If you are in the European Economic Area or the United Kingdom, or you are a data protection authority there, contact <strong>Noor El-Din Walid</strong> at <a href="mailto:{EMAIL}">{EMAIL}</a> about anything to do with personal data. We have no office in the EU or the UK.</p>
+<p>If you are in the European Economic Area or the United Kingdom, or you are a data protection authority there, contact us at <a href="mailto:{EMAIL}">{EMAIL}</a> about anything to do with personal data. We have no office in the EU or the UK.</p>
 """),
     "ar": ("سياسة الخصوصية", "ما يحفظه لاعب الظل ولماذا، ومن يتعامل معه، ومدة حفظه، وكيف تحذفه.", f"""
 <h1>سياسة الخصوصية</h1>
@@ -287,7 +287,7 @@ PAGES["privacy/"] = {
 <h2 id="contact">11. التواصل</h2>
 {CONTACT_AR}
 <h3 id="eu">إذا كنت في الاتحاد الأوروبي أو المملكة المتحدة</h3>
-<p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، أو كنت جهة لحماية البيانات هناك، فتواصل مع <strong>نور الدين وليد</strong> على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a> في كل ما يخص البيانات الشخصية. ليس لدينا مكتب في الاتحاد الأوروبي أو المملكة المتحدة.</p>
+<p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، أو كنت جهة لحماية البيانات هناك، فتواصل معنا على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a> في كل ما يخص البيانات الشخصية. ليس لدينا مكتب في الاتحاد الأوروبي أو المملكة المتحدة.</p>
 """),
 }
 
