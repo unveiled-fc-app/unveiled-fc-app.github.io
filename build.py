@@ -63,7 +63,7 @@ PAGES["privacy/"] = {
 <li>Your nickname, kit and settings stay <strong>on your device</strong>.</li>
 <li>Ads are <strong>never personalised</strong>. We do not track you across apps and the app never asks for permission to track.</li>
 <li>If you buy something, Apple takes the payment. We keep only what you own, <strong>never your card</strong>.</li>
-<li>No analytics tools. We never sell your data.</li>
+<li>We use no outside analytics tools. We never sell your data.</li>
 <li>Delete your account any time in the app: <strong>Settings › Account › Delete account</strong>.</li>
 </ul>
 </div>
@@ -82,8 +82,9 @@ PAGES["privacy/"] = {
 <tr><th scope="row">Connection status</th><td>In a room or ranked, when the app last contacted us and whether you are away, so a match does not wait for someone who has left. The time of last contact is deleted shortly after you leave.</td><td>Our server</td></tr>
 <tr><th scope="row">App check and sign-in limits</th><td>To stop floods of fake accounts, the server may use Apple’s App Attest to check that a sign-in comes from a genuine copy of the app. It checks a one-time key and certificate and does not store them. A random code for the check is deleted within minutes, and we keep only daily totals of the results. The server also limits sign-ins from the same internet address: our database keeps a group number shared by very many addresses, not the address itself.</td><td>Our server</td></tr>
 <tr><th scope="row">Extra-game codes</th><td>If the app offers an extra game for watching an ad, it uses a single-use code. Google confirms to our server that the ad finished. The code names no one.</td><td>Our server</td></tr>
-<tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We never receive your card, your name or your Apple Account.</td><td>Our server and RevenueCat (section 4)</td></tr>
+<tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We also count how many people own each, as a number only. We never receive your card, your name or your Apple Account.</td><td>Our server and RevenueCat (section 4)</td></tr>
 <tr><th scope="row">Feedback and reports</th><td>If you send feedback, a problem or a mistake: its type, what you write (up to 500 characters), the date, your app version and language, your guest account’s random ID and, for a mistake, the reason you chose and the game and puzzle. We use it to fix and improve the app. Please don’t write personal details in it. We cannot reply, because we do not know who you are.</td><td>Our server, for 90 days</td></tr>
+<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are, how many joined and how many played each day, which language they use, how many matches were played in each game and mode, and how often a puzzle was solved. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles and improve the app.</td><td>Our server</td></tr>
 <tr><th scope="row">Nickname, kit and settings</th><td>Your nickname, kit colours, game settings, appearance and reminder time.</td><td>Your device only, never sent to us</td></tr>
 </tbody>
 </table></div>
@@ -97,7 +98,7 @@ PAGES["privacy/"] = {
 <p>Other players never see your nickname or what you guessed, though in a live match they see who won each round. Players cannot send each other messages in the app. A room invite contains only the room’s code, and you choose who gets it.</p>
 
 <h2 id="not">2. What we do not collect</h2>
-<p>No real name, email, phone number, birth date, payment card, contacts, photos or precise location. No advertising identifier (IDFA): the app never asks for permission to track. No analytics or tracking tools. We do not sell your data or use it for advertising profiles. Apart from us, only the companies in section 4 handle it, and other players see only what section 1 lists.</p>
+<p>No real name, email, phone number, birth date, payment card, contacts, photos or precise location. No advertising identifier (IDFA): the app never asks for permission to track. We use no outside analytics tools and no tracking tools. We do not sell your data or use it for advertising profiles. Apart from us, only the companies in section 4 handle it, and other players see only what section 1 lists.</p>
 
 <h2 id="ads">3. Ads</h2>
 <p>The free version shows ads from <strong>Google AdMob</strong>. Every ad request asks for <strong>non-personalised ads</strong>, so ads are not based on your past behaviour. To show and count ads, limit how often you see the same one and prevent fraud, Google may use an identifier that is not the advertising ID and a rough location worked out from your internet connection. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
@@ -119,7 +120,7 @@ PAGES["privacy/"] = {
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
 <ul>
 <li><strong>providing the service you asked for</strong>: your guest sign-in, language, games, progress, friend rooms, ranked and purchases;</li>
-<li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, fixing crashes, and using the feedback and reports you choose to send;</li>
+<li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, fixing crashes, using the feedback and reports you choose to send, and counting totals without IDs to choose puzzles and improve the app;</li>
 <li><strong>consent</strong> for ads where the law requires it, which you can withdraw any time (section 3).</li>
 </ul>
 
@@ -131,6 +132,7 @@ PAGES["privacy/"] = {
 <li>Our record of what you own, and any feedback and reports you sent, are also deleted within 30 days, and we ask RevenueCat to delete its record. Apple keeps its own record of your purchases.</li>
 <li><strong>Deleting your account does not cancel a subscription.</strong> Cancel it in your App Store settings, or Apple keeps charging for it.</li>
 <li>Two things may remain: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you.</li>
+<li>Totals we have already counted (section 1) stay. They hold no ID.</li>
 </ul>
 <p>If you delete the app without deleting your account first, your games stay on our server, linked only to a random guest account that names no one.</p>
 
@@ -179,7 +181,7 @@ PAGES["privacy/"] = {
 <li>لقبك وقميصك وإعداداتك تبقى <strong>على جهازك</strong>.</li>
 <li>الإعلانات <strong>غير مخصّصة أبدًا</strong>. لا نتتبعك عبر التطبيقات، ولا يطلب التطبيق إذن التتبع.</li>
 <li>إذا اشتريت شيئًا، تتولى Apple الدفع. ولا نحفظ إلا ما تملكه، <strong>ولا نحفظ بطاقتك أبدًا</strong>.</li>
-<li>لا أدوات تحليلات. لا نبيع بياناتك أبدًا.</li>
+<li>لا نستخدم أدوات تحليلات خارجية. لا نبيع بياناتك أبدًا.</li>
 <li>احذف حسابك متى شئت من التطبيق: <strong>الإعدادات › الحساب › حذف الحساب</strong>.</li>
 </ul>
 </div>
@@ -198,8 +200,9 @@ PAGES["privacy/"] = {
 <tr><th scope="row">حالة الاتصال</th><td>في الغرف ومباريات التصنيف: آخر وقت اتصل فيه التطبيق بنا، وهل أنت غائب، كي لا تنتظر المباراة من غادرها. يُحذف وقت آخر اتصال بعد مغادرتك بقليل.</td><td>خادمنا</td></tr>
 <tr><th scope="row">فحص التطبيق وحدود الدخول</th><td>لمنع سيل الحسابات الوهمية، قد يستخدم الخادم خدمة App Attest من Apple للتأكد من أن الدخول يأتي من نسخة أصلية من التطبيق. يفحص الخادم مفتاحًا وشهادة يُستخدمان مرة واحدة ولا يحفظهما. ويُحذف الرمز العشوائي الخاص بالفحص خلال دقائق، ولا نحفظ إلا أعدادًا يومية إجمالية للنتائج. ويحدّ الخادم أيضًا من مرات الدخول من عنوان الإنترنت نفسه: تحفظ قاعدة بياناتنا رقم مجموعة تشترك فيها عناوين كثيرة جدًا، لا العنوان نفسه.</td><td>خادمنا</td></tr>
 <tr><th scope="row">رموز المباراة الإضافية</th><td>إذا عرض التطبيق مباراة إضافية مقابل مشاهدة إعلان، فإنه يستخدم رمزًا صالحًا لمرة واحدة. تؤكد Google لخادمنا أن الإعلان انتهى. الرمز لا يحدد هوية أحد.</td><td>خادمنا</td></tr>
-<tr><th scope="row">المشتريات</th><td>ما تملكه: برو وخطته، وموعد انتهاء الاشتراك، وإزالة الإعلانات، ليفعّلها التطبيق لك. لا تصلنا بطاقتك ولا اسمك ولا حسابك لدى Apple أبدًا.</td><td>خادمنا وRevenueCat (القسم 4)</td></tr>
+<tr><th scope="row">المشتريات</th><td>ما تملكه: برو وخطته، وموعد انتهاء الاشتراك، وإزالة الإعلانات، ليفعّلها التطبيق لك. ونحسب أيضًا عدد من يملك كلًّا منها، كرقم فقط. لا تصلنا بطاقتك ولا اسمك ولا حسابك لدى Apple أبدًا.</td><td>خادمنا وRevenueCat (القسم 4)</td></tr>
 <tr><th scope="row">الآراء والبلاغات</th><td>إذا أرسلت رأيًا أو مشكلة أو خطأ، نحفظ نوعه، وما تكتبه (حتى 500 حرف)، والتاريخ، وإصدار التطبيق ولغته، والمعرّف العشوائي لحساب الضيف، ونحفظ مع بلاغ الخطأ السبب الذي اخترته واللعبة واللغز. نستخدمها لإصلاح التطبيق وتحسينه. من فضلك لا تكتب فيها بيانات شخصية. ولا يمكننا الرد لأننا لا نعرف هويتك.</td><td>خادمنا، لمدة 90 يومًا</td></tr>
+<tr><th scope="row">الأرقام الإجمالية</th><td>من البيانات أعلاه نحسب أرقامًا إجمالية: عدد اللاعبين، وعدد من انضموا ومن لعبوا كل يوم، ولغاتهم، وعدد المباريات في كل لعبة وكل طور، ونسبة حل كل لغز. لا تحمل هذه الأرقام أي معرّف، ولا نُظهر أبدًا أي مجموعة منها تقل عن 10 أشخاص. نستخدمها لاختيار الألغاز وتحسين التطبيق.</td><td>خادمنا</td></tr>
 <tr><th scope="row">اللقب والقميص والإعدادات</th><td>لقبك وألوان قميصك وإعدادات اللعب والمظهر ووقت التذكير.</td><td>جهازك فقط، ولا تُرسل إلينا</td></tr>
 </tbody>
 </table></div>
@@ -213,7 +216,7 @@ PAGES["privacy/"] = {
 <p>لا يرى اللاعبون الآخرون لقبك ولا تخميناتك أبدًا، لكنهم يرون في المباراة المباشرة من فاز بكل جولة. ولا يمكن للاعبين تبادل الرسائل داخل التطبيق. لا تحتوي دعوة الغرفة إلا على رمزها، وأنت من يختار من تصله.</p>
 
 <h2 id="not">2. ما لا نجمعه</h2>
-<p>لا اسم حقيقي ولا بريد إلكتروني ولا رقم هاتف ولا تاريخ ميلاد ولا بطاقة دفع ولا جهات اتصال ولا صور ولا موقع دقيق. لا معرّف إعلانات (IDFA): لا يطلب التطبيق إذن التتبع أبدًا. لا أدوات تحليلات أو تتبع. لا نبيع بياناتك ولا نستخدمها لبناء ملفات إعلانية. لا يتعامل معها غيرنا إلا الشركات المذكورة في القسم 4، ولا يرى اللاعبون الآخرون إلا ما يذكره القسم 1.</p>
+<p>لا اسم حقيقي ولا بريد إلكتروني ولا رقم هاتف ولا تاريخ ميلاد ولا بطاقة دفع ولا جهات اتصال ولا صور ولا موقع دقيق. لا معرّف إعلانات (IDFA): لا يطلب التطبيق إذن التتبع أبدًا. لا نستخدم أدوات تحليلات خارجية ولا أدوات تتبع. لا نبيع بياناتك ولا نستخدمها لبناء ملفات إعلانية. لا يتعامل معها غيرنا إلا الشركات المذكورة في القسم 4، ولا يرى اللاعبون الآخرون إلا ما يذكره القسم 1.</p>
 
 <h2 id="ads">3. الإعلانات</h2>
 <p>تعرض النسخة المجانية إعلانات من <strong>Google AdMob</strong>. كل طلب إعلان يطلب <strong>إعلانات غير مخصّصة</strong>، فلا تعتمد الإعلانات على سلوكك السابق. لعرض الإعلانات وعدّها، والحد من تكرار الإعلان نفسه، ومنع الاحتيال، قد تستخدم Google معرّفًا غير معرّف الإعلانات وموقعًا تقريبيًا يُستنتج من اتصالك بالإنترنت. اطّلع على <a href="https://policies.google.com/technologies/partner-sites?hl=ar">كيف تستخدم Google المعلومات من التطبيقات التي تستخدم خدماتها</a>.</p>
@@ -235,7 +238,7 @@ PAGES["privacy/"] = {
 <p>حين تطلب قوانين مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، أو نظام حماية البيانات الشخصية في المملكة العربية السعودية، أساسًا نظاميًا، فإننا نعتمد على:</p>
 <ul>
 <li><strong>تقديم الخدمة التي طلبتها</strong>: دخول الضيف واللغة والمباريات والتقدّم وغرف الأصدقاء ومباريات التصنيف والمشتريات؛</li>
-<li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة (بما في ذلك فحص التطبيق وحدود الدخول وحالة الاتصال)، ومنع إساءة الاستخدام، وإصلاح الأعطال، والاستفادة من الآراء والبلاغات التي تختار إرسالها؛</li>
+<li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة (بما في ذلك فحص التطبيق وحدود الدخول وحالة الاتصال)، ومنع إساءة الاستخدام، وإصلاح الأعطال، والاستفادة من الآراء والبلاغات التي تختار إرسالها، وحساب أرقام إجمالية بلا معرّفات لاختيار الألغاز وتحسين التطبيق؛</li>
 <li><strong>الموافقة</strong> على الإعلانات حيث يشترطها القانون، ويمكنك سحبها متى شئت (القسم 3).</li>
 </ul>
 
@@ -247,6 +250,7 @@ PAGES["privacy/"] = {
 <li>يُحذف أيضًا خلال 30 يومًا سجلنا لما تملكه وما أرسلته من آراء وبلاغات، ونطلب من RevenueCat حذف سجلها. وتحتفظ Apple بسجلها الخاص بمشترياتك.</li>
 <li><strong>حذف حسابك لا يلغي الاشتراك.</strong> ألغِه من إعدادات App Store، وإلا فستستمر Apple في تحصيل رسومه.</li>
 <li>قد يبقى أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك.</li>
+<li>تبقى الأرقام الإجمالية التي حسبناها من قبل (القسم 1)، وهي لا تحمل أي معرّف.</li>
 </ul>
 <p>إذا حذفت التطبيق دون حذف حسابك أولًا، تبقى مبارياتك على خادمنا مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد.</p>
 
@@ -488,7 +492,7 @@ PAGES["delete-account/"] = {
 <li>Our record of what you bought, and any feedback and reports you sent: within 30 days. We also ask RevenueCat, which checks purchases for us, to delete its record.</li>
 <li>Your nickname, kit and settings on the device: when you delete the app.</li>
 </ul>
-<p>Two things may remain on our server: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you. Deleting cannot be undone.</p>
+<p>Two things may remain on our server: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you. Totals we have already counted, such as how many people joined on a day, also stay. They hold no ID. Deleting cannot be undone.</p>
 <p><strong>Have a subscription?</strong> Deleting your account does not cancel it. Cancel it in your App Store settings, or Apple keeps charging for it. Apple keeps its own record of your purchases.</p>
 <h2 id="no-app">If you no longer have the app</h2>
 <p>Your games are linked only to a random guest account that names no one. Because we do not know who you are, we cannot find that account without the device it was made on. Reinstall the app on the same device to delete it, or contact us.</p>
@@ -509,7 +513,7 @@ PAGES["delete-account/"] = {
 <li>سجلنا لما اشتريته، وما أرسلته من آراء وبلاغات: خلال 30 يومًا. ونطلب أيضًا من RevenueCat، التي تتحقق من المشتريات لنا، حذف سجلها.</li>
 <li>لقبك وقميصك وإعداداتك على الجهاز: عند حذف التطبيق.</li>
 </ul>
-<p>قد يبقى على خادمنا أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك. لا يمكن التراجع عن الحذف.</p>
+<p>قد يبقى على خادمنا أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك. وتبقى أيضًا الأرقام الإجمالية التي حسبناها من قبل، مثل عدد من انضموا في يوم ما، وهي لا تحمل أي معرّف. لا يمكن التراجع عن الحذف.</p>
 <p><strong>لديك اشتراك؟</strong> حذف حسابك لا يلغيه. ألغِه من إعدادات App Store، وإلا فستستمر Apple في تحصيل رسومه. وتحتفظ Apple بسجلها الخاص بمشترياتك.</p>
 <h2 id="no-app">إذا لم يعد التطبيق لديك</h2>
 <p>مبارياتك مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد. ولأننا لا نعرف هويتك، لا يمكننا العثور على هذا الحساب دون الجهاز الذي أُنشئ عليه. أعد تثبيت التطبيق على الجهاز نفسه لحذفه، أو تواصل معنا.</p>
