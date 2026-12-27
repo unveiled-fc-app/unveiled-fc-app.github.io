@@ -57,7 +57,7 @@ PAGES["privacy/"] = {
 <div class="note">
 <h2>The short version</h2>
 <ul>
-<li>You play as a <strong>guest</strong>. The app makes a random username and password for you. We never ask for your name, email, phone number or birth date.</li>
+<li>You play as a <strong>guest</strong>. The app makes a random username and password for you. If you like, you can connect Apple or Google, so you can open your games on another phone. We never keep your name, email, phone number or birth date.</li>
 <li>We keep whether you are 18 or over, your app language, and your games with the scores, ratings and progress that come from them.</li>
 <li>In friend rooms and ranked, other players see your scores but <strong>never a name</strong>. There is no chat.</li>
 <li>Your nickname, kit and settings stay <strong>on your device</strong>.</li>
@@ -73,6 +73,7 @@ PAGES["privacy/"] = {
 <thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Where</th></tr></thead>
 <tbody>
 <tr><th scope="row">Guest sign-in</th><td>A random username and password the app creates, so the server knows which games are yours. We store the password only in scrambled (hashed) form.</td><td>Your device (Keychain) and our server</td></tr>
+<tr><th scope="row">Apple or Google sign-in (only if you connect it)</th><td>The ID that Apple or Google gives us for you, so you can open your games on another phone. The app asks Apple for no name and no email. Google sends your name, email and picture along with its ID; our server does not read or keep them. Once you connect, the random guest username and password are deleted.</td><td>Our server. Your device (Keychain) keeps only which one you connected</td></tr>
 <tr><th scope="row">Age group</th><td>Whether you are 18 or over, so the app can treat players under 18 appropriately. We never keep your birth date or exact age.</td><td>Our server</td></tr>
 <tr><th scope="row">App language</th><td>English or Arabic, so clues and names arrive in your language.</td><td>Our server</td></tr>
 <tr><th scope="row">Your games</th><td>Matches (solo, daily, friend room and ranked), rounds, guesses, points, daily puzzle results, statistics, how many free and ranked games you started today, and when each happened. The server uses them to run each game fairly, show your history and statistics, and apply the daily limits.</td><td>Our server</td></tr>
@@ -82,9 +83,9 @@ PAGES["privacy/"] = {
 <tr><th scope="row">Connection status</th><td>In a room or ranked, when the app last contacted us and whether you are away, so a match does not wait for someone who has left. The time of last contact is deleted shortly after you leave.</td><td>Our server</td></tr>
 <tr><th scope="row">App check and sign-in limits</th><td>To stop floods of fake accounts, the server may use Apple’s App Attest to check that a sign-in comes from a genuine copy of the app. It checks a one-time key and certificate and does not store them. A random code for the check is deleted within minutes, and we keep only daily totals of the results. The server also limits sign-ins from the same internet address: our database keeps a group number shared by very many addresses, not the address itself.</td><td>Our server</td></tr>
 <tr><th scope="row">Extra-game codes</th><td>If the app offers an extra game for watching an ad, it uses a single-use code. Google confirms to our server that the ad finished. The code names no one.</td><td>Our server</td></tr>
-<tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We also count how many people own each, as a number only. We never receive your card, your name or your Apple Account.</td><td>Our server and RevenueCat (section 4)</td></tr>
-<tr><th scope="row">Feedback and reports</th><td>If you send feedback, a problem or a mistake: its type, what you write (up to 500 characters), the date, your app version and language, your guest account’s random ID and, for a mistake, the reason you chose and the game and puzzle. We use it to fix and improve the app. Please don’t write personal details in it. We cannot reply, because we do not know who you are.</td><td>Our server, for 90 days</td></tr>
-<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are, how many joined and how many played each day, which language they use, how many matches were played in each game and mode, and how often a puzzle was solved. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles and improve the app.</td><td>Our server</td></tr>
+<tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We also count how many people own each, as a number only. We never receive your card or your name, or which Apple Account paid.</td><td>Our server and RevenueCat (section 4)</td></tr>
+<tr><th scope="row">Feedback and reports</th><td>If you send feedback, a problem or a mistake: its type, what you write (up to 500 characters), the date, your app version and language, your account’s random ID in the app and, for a mistake, the reason you chose and the game and puzzle. We use it to fix and improve the app. Please don’t write personal details in it. We cannot reply, because we have no contact details for you.</td><td>Our server, for 90 days</td></tr>
+<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are, how many joined and how many played each day, which language they use, how many play as a guest or have connected Apple or Google, how many matches were played in each game and mode, and how often a puzzle was solved. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles and improve the app.</td><td>Our server</td></tr>
 <tr><th scope="row">Nickname, kit and settings</th><td>Your nickname, kit colours, game settings, appearance and reminder time.</td><td>Your device only, never sent to us</td></tr>
 </tbody>
 </table></div>
@@ -107,9 +108,9 @@ PAGES["privacy/"] = {
 <h2 id="providers">4. Who else handles your data</h2>
 <ul>
 <li><strong>Convex</strong> (Convex, Inc., United States) runs our server and database. Your data is stored in the European Union (Ireland).</li>
-<li><strong>Google</strong> (Google LLC and Google Ireland Ltd) shows ads, as described in section 3.</li>
+<li><strong>Google</strong> (Google LLC and Google Ireland Ltd) shows ads, as described in section 3. If you choose Continue with Google, it also signs you in, and it learns that you use this app and sees your internet address. Google says its sign-in software can also collect your phone number, approximate location, a device ID and how you use it, for signing you in and for its own analytics. We do not receive any of that.</li>
 <li><strong>RevenueCat</strong> (RevenueCat, Inc., United States) checks purchases with Apple and tells our server what you own. The app contacts it only when you open a store screen, or at launch while a purchase is still waiting to be confirmed. It receives a random ID, basic details such as your device model, iOS version, app version and languages, your App Store country, and what you bought. As with any internet service, it also receives your internet address, which can show your country. It never receives your name or card.</li>
-<li><strong>Apple</strong> takes payments for purchases, distributes the app and provides App Attest, the check described in section 1. If the check is not available on your device, you can still play. If you chose to share analytics with app developers in your iPhone or iPad settings, Apple sends us anonymous crash reports. You can turn this off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</li>
+<li><strong>Apple</strong> takes payments for purchases, distributes the app and provides App Attest, the check described in section 1. If the check is not available on your device, you can still play. If you choose Continue with Apple, it also signs you in. It then tells us if you stop using your Apple Account with the app or delete it, and we delete your account in the app. If you also connected Google, we delete only the ID from Apple. If you chose to share analytics with app developers in your iPhone or iPad settings, Apple sends us anonymous crash reports. You can turn this off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</li>
 <li><strong>GitHub</strong> (GitHub, Inc., United States) hosts this website, including the page a shared link or room invite opens when the app is not installed. GitHub logs visitors’ internet addresses for security. We do not see those logs.</li>
 </ul>
 <p>Daily reminders are scheduled on your device. No push notification token is sent to us.</p>
@@ -119,7 +120,7 @@ PAGES["privacy/"] = {
 <h2 id="bases">5. Legal bases</h2>
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
 <ul>
-<li><strong>providing the service you asked for</strong>: your guest sign-in, language, games, progress, friend rooms, ranked and purchases;</li>
+<li><strong>providing the service you asked for</strong>: your sign-in, language, games, progress, friend rooms, ranked and purchases;</li>
 <li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, fixing crashes, using the feedback and reports you choose to send, and counting totals without IDs to choose puzzles and improve the app;</li>
 <li><strong>consent</strong> for ads where the law requires it, which you can withdraw any time (section 3).</li>
 </ul>
@@ -127,18 +128,19 @@ PAGES["privacy/"] = {
 <h2 id="keep">6. How long we keep it and how to delete it</h2>
 <p>We keep your data until you delete your account, except feedback and reports, which we delete after 90 days. To delete your account, open the app and go to <strong>Settings › Account › Delete account</strong> (see <a href="../delete-account/">Delete your account</a>).</p>
 <ul>
-<li>Your sign-in and profile are deleted immediately.</li>
+<li>Your sign-in and profile are deleted immediately, including the ID from Apple or Google. If you connected Apple, it asks you to confirm, and we cancel the app’s permission with Apple. If that does not work, the app tells you how to remove it in your iPhone settings.</li>
 <li>Your games, results, statistics, ratings and progress are deleted within 30 days, and you leave the leaderboard.</li>
 <li>Our record of what you own, and any feedback and reports you sent, are also deleted within 30 days, and we ask RevenueCat to delete its record. Apple keeps its own record of your purchases.</li>
 <li><strong>Deleting your account does not cancel a subscription.</strong> Cancel it in your App Store settings, or Apple keeps charging for it.</li>
 <li>Two things may remain: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you.</li>
 <li>Totals we have already counted (section 1) stay. They hold no ID.</li>
 </ul>
-<p>If you delete the app without deleting your account first, your games stay on our server, linked only to a random guest account that names no one.</p>
+<p>If you delete the app without deleting your account first, your games stay on our server, linked to a random guest account that names no one or, if you connected Apple or Google, to the ID it gave us. Then you can sign in again on any phone and delete them.</p>
 
 <h2 id="children">7. Children</h2>
-<p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. If you say you are 13 to 17, we tell Google, so that it applies its protections for teens. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
+<p>You must be 13 or older to play, and the app asks your age group before it makes any account. If you say you are under 13, the app does not let you continue and makes no guest account. A mark stays on the device, and is never sent to us, so that the app does not ask again. We do not knowingly keep data about children under 13. If you say you are 13 to 17, the app asks for a parent or guardian to agree before you play. We do not keep a record of that agreement. Every player gets non-personalised ads, and we ask Google to apply its protections for teens to every player, so it does not learn your age group from us. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
 <p>In some countries you must be older than 13 to agree to the use of your data yourself: up to 16 in parts of the European Union, and up to 18 in Egypt and Saudi Arabia. If you are younger than that, ask a parent or guardian to agree before you play, and to make the ad choice for you if Google’s consent form appears. If you believe a child under 13 is playing, email us.</p>
+<p><strong>Apple’s age range.</strong> Where Apple tells the app that the law requires it, for example in some US states, the app also asks Apple for your age range: under 13, 13 to 17, or 18 and over. We never receive your birth date. If Apple’s range is younger than your answer, the app asks you to choose your age group again or to correct your age in your Apple Account. If the range is under 13, it stops and leaves only the mark described above. The app uses the range only while you set up the game, on your device. We do not save it, send it to our server or share it with Google. What we keep is your own answer: 18 or over, or not.</p>
 
 <h2 id="rights">8. Your rights</h2>
 <p>You can use these rights wherever you live:</p>
@@ -149,7 +151,7 @@ PAGES["privacy/"] = {
 <li><strong>Object</strong> to uses based on our legitimate interests, or ask us to <strong>restrict</strong> how we use your data.</li>
 <li><strong>Withdraw consent</strong> for ads at any time (section 3). This does not affect what was done before.</li>
 </ul>
-<p>To use them, email us (section 11). We answer within one month, or within 45 days in the United States, and we tell you if the law allows us more time and we need it. It is free, and we will not treat you differently for asking. A guest account names no one, so we may ask for details of your games to find yours. If we still cannot tell which account is yours, we may not be able to act on an email request, but you can delete the account yourself in the app.</p>
+<p>To use them, email us (section 11). We answer within one month, or within 45 days in the United States, and we tell you if the law allows us more time and we need it. It is free, and we will not treat you differently for asking. Your account does not carry your name or email, so we may ask for details of your games to find yours. If we still cannot tell which account is yours, we may not be able to act on an email request, but you can delete the account yourself in the app.</p>
 <p>We do not make decisions based only on automated processing that have legal or similarly significant effects on you.</p>
 <p><strong>Complaints.</strong> If you think we have handled your data wrongly, email us and say it is a complaint. We confirm within 30 days that we have it, look into it without undue delay and tell you the outcome.</p>
 <p>You can also complain to your data protection authority, for example the Personal Data Protection Center in Egypt, SDAIA in Saudi Arabia, <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">the authority in your EU country</a> or the ICO in the United Kingdom.</p>
@@ -157,7 +159,7 @@ PAGES["privacy/"] = {
 
 <h2 id="security">9. Security</h2>
 <p>All traffic between the app and our server is encrypted. Your guest sign-in is kept in your device’s Keychain, and the server stores only a hashed password. The server, not the app, decides game results and scores. Only the developer can reach the production server, and that access is protected by multi-factor authentication.</p>
-<p>If a data breach is likely to put you at risk, we will tell the authorities and the affected players as the law requires, including the authority within 72 hours where the GDPR or the UK GDPR applies. Because we have no contact details for guests, we would tell you on this website and, where we can, in the app. To report a security problem, email us (section 11).</p>
+<p>If a data breach is likely to put you at risk, we will tell the authorities and the affected players as the law requires, including the authority within 72 hours where the GDPR or the UK GDPR applies. Because we have no contact details for players, we would tell you on this website and, where we can, in the app. To report a security problem, email us (section 11).</p>
 
 <h2 id="changes">10. Changes to this policy</h2>
 <p>If we change this policy, we will update the date at the top. If a change affects what we collect or how we use it, we will tell you in the app first.</p>
@@ -175,7 +177,7 @@ PAGES["privacy/"] = {
 <div class="note">
 <h2>باختصار</h2>
 <ul>
-<li>تلعب <strong>كضيف</strong>. ينشئ التطبيق لك اسم مستخدم وكلمة مرور عشوائيين. لا نطلب اسمك أو بريدك أو رقم هاتفك أو تاريخ ميلادك.</li>
+<li>تلعب <strong>كضيف</strong>. ينشئ التطبيق لك اسم مستخدم وكلمة مرور عشوائيين. ويمكنك إن أردت ربط Apple أو Google لتفتح مبارياتك على هاتف آخر. لا نحتفظ أبدًا باسمك أو بريدك أو رقم هاتفك أو تاريخ ميلادك.</li>
 <li>نحفظ هل عمرك 18 سنة أو أكثر، ولغة التطبيق، ومبارياتك وما ينتج عنها من نقاط وتصنيف وتقدّم.</li>
 <li>في غرف الأصدقاء ومباريات التصنيف، يرى اللاعبون الآخرون نقاطك، <strong>ولا يرون أي اسم أبدًا</strong>. ولا توجد محادثة.</li>
 <li>لقبك وقميصك وإعداداتك تبقى <strong>على جهازك</strong>.</li>
@@ -191,6 +193,7 @@ PAGES["privacy/"] = {
 <thead><tr><th scope="col">البيانات</th><th scope="col">السبب</th><th scope="col">المكان</th></tr></thead>
 <tbody>
 <tr><th scope="row">دخول الضيف</th><td>اسم مستخدم وكلمة مرور عشوائيان ينشئهما التطبيق، ليعرف الخادم أي المباريات لك. نحفظ كلمة المرور مشفّرة تشفيرًا أحادي الاتجاه فقط.</td><td>جهازك (سلسلة المفاتيح) وخادمنا</td></tr>
+<tr><th scope="row">الدخول عبر Apple أو Google (فقط إذا ربطته)</th><td>المعرّف الذي تمنحنا إياه Apple أو Google لك، لتفتح مبارياتك على هاتف آخر. لا يطلب التطبيق من Apple اسمًا ولا بريدًا. وترسل Google اسمك وبريدك وصورتك مع المعرّف، ولا يقرؤها خادمنا ولا يحتفظ بها. وبعد الربط يُحذف اسم مستخدم الضيف وكلمة مروره العشوائيان.</td><td>خادمنا. ويحفظ جهازك (سلسلة المفاتيح) فقط أيهما ربطت</td></tr>
 <tr><th scope="row">الفئة العمرية</th><td>هل عمرك 18 سنة أو أكثر، ليتعامل التطبيق مع اللاعبين دون 18 بما يناسبهم. لا نحفظ تاريخ ميلادك ولا عمرك بالضبط.</td><td>خادمنا</td></tr>
 <tr><th scope="row">لغة التطبيق</th><td>العربية أو الإنجليزية، لتصلك التلميحات والأسماء بلغتك.</td><td>خادمنا</td></tr>
 <tr><th scope="row">مبارياتك</th><td>المباريات (الفردية واليومية وغرف الأصدقاء والتصنيف) والجولات والتخمينات والنقاط ونتائج اللغز اليومي والإحصاءات، وعدد المباريات المجانية ومباريات التصنيف التي بدأتها اليوم، ووقت كل منها. يستخدمها الخادم ليدير كل مباراة بعدل، ويعرض سجلك وإحصاءاتك، ويطبّق الحدود اليومية.</td><td>خادمنا</td></tr>
@@ -200,9 +203,9 @@ PAGES["privacy/"] = {
 <tr><th scope="row">حالة الاتصال</th><td>في الغرف ومباريات التصنيف: آخر وقت اتصل فيه التطبيق بنا، وهل أنت غائب، كي لا تنتظر المباراة من غادرها. يُحذف وقت آخر اتصال بعد مغادرتك بقليل.</td><td>خادمنا</td></tr>
 <tr><th scope="row">فحص التطبيق وحدود الدخول</th><td>لمنع سيل الحسابات الوهمية، قد يستخدم الخادم خدمة App Attest من Apple للتأكد من أن الدخول يأتي من نسخة أصلية من التطبيق. يفحص الخادم مفتاحًا وشهادة يُستخدمان مرة واحدة ولا يحفظهما. ويُحذف الرمز العشوائي الخاص بالفحص خلال دقائق، ولا نحفظ إلا أعدادًا يومية إجمالية للنتائج. ويحدّ الخادم أيضًا من مرات الدخول من عنوان الإنترنت نفسه: تحفظ قاعدة بياناتنا رقم مجموعة تشترك فيها عناوين كثيرة جدًا، لا العنوان نفسه.</td><td>خادمنا</td></tr>
 <tr><th scope="row">رموز المباراة الإضافية</th><td>إذا عرض التطبيق مباراة إضافية مقابل مشاهدة إعلان، فإنه يستخدم رمزًا صالحًا لمرة واحدة. تؤكد Google لخادمنا أن الإعلان انتهى. الرمز لا يحدد هوية أحد.</td><td>خادمنا</td></tr>
-<tr><th scope="row">المشتريات</th><td>ما تملكه: برو وخطته، وموعد انتهاء الاشتراك، وإزالة الإعلانات، ليفعّلها التطبيق لك. ونحسب أيضًا عدد من يملك كلًّا منها، كرقم فقط. لا تصلنا بطاقتك ولا اسمك ولا حسابك لدى Apple أبدًا.</td><td>خادمنا وRevenueCat (القسم 4)</td></tr>
-<tr><th scope="row">الآراء والبلاغات</th><td>إذا أرسلت رأيًا أو مشكلة أو خطأ، نحفظ نوعه، وما تكتبه (حتى 500 حرف)، والتاريخ، وإصدار التطبيق ولغته، والمعرّف العشوائي لحساب الضيف، ونحفظ مع بلاغ الخطأ السبب الذي اخترته واللعبة واللغز. نستخدمها لإصلاح التطبيق وتحسينه. من فضلك لا تكتب فيها بيانات شخصية. ولا يمكننا الرد لأننا لا نعرف هويتك.</td><td>خادمنا، لمدة 90 يومًا</td></tr>
-<tr><th scope="row">الأرقام الإجمالية</th><td>من البيانات أعلاه نحسب أرقامًا إجمالية: عدد اللاعبين، وعدد من انضموا ومن لعبوا كل يوم، ولغاتهم، وعدد المباريات في كل لعبة وكل طور، ونسبة حل كل لغز. لا تحمل هذه الأرقام أي معرّف، ولا نُظهر أبدًا أي مجموعة منها تقل عن 10 أشخاص. نستخدمها لاختيار الألغاز وتحسين التطبيق.</td><td>خادمنا</td></tr>
+<tr><th scope="row">المشتريات</th><td>ما تملكه: برو وخطته، وموعد انتهاء الاشتراك، وإزالة الإعلانات، ليفعّلها التطبيق لك. ونحسب أيضًا عدد من يملك كلًّا منها، كرقم فقط. لا تصلنا بطاقتك ولا اسمك أبدًا، ولا نعرف أي حساب Apple دفع.</td><td>خادمنا وRevenueCat (القسم 4)</td></tr>
+<tr><th scope="row">الآراء والبلاغات</th><td>إذا أرسلت رأيًا أو مشكلة أو خطأ، نحفظ نوعه، وما تكتبه (حتى 500 حرف)، والتاريخ، وإصدار التطبيق ولغته، والمعرّف العشوائي لحسابك في التطبيق، ونحفظ مع بلاغ الخطأ السبب الذي اخترته واللعبة واللغز. نستخدمها لإصلاح التطبيق وتحسينه. من فضلك لا تكتب فيها بيانات شخصية. ولا يمكننا الرد لأننا لا نملك وسيلة تواصل معك.</td><td>خادمنا، لمدة 90 يومًا</td></tr>
+<tr><th scope="row">الأرقام الإجمالية</th><td>من البيانات أعلاه نحسب أرقامًا إجمالية: عدد اللاعبين، وعدد من انضموا ومن لعبوا كل يوم، ولغاتهم، وعدد من يلعبون كضيوف ومن ربطوا Apple أو Google، وعدد المباريات في كل لعبة وكل طور، ونسبة حل كل لغز. لا تحمل هذه الأرقام أي معرّف، ولا نُظهر أبدًا أي مجموعة منها تقل عن 10 أشخاص. نستخدمها لاختيار الألغاز وتحسين التطبيق.</td><td>خادمنا</td></tr>
 <tr><th scope="row">اللقب والقميص والإعدادات</th><td>لقبك وألوان قميصك وإعدادات اللعب والمظهر ووقت التذكير.</td><td>جهازك فقط، ولا تُرسل إلينا</td></tr>
 </tbody>
 </table></div>
@@ -225,9 +228,9 @@ PAGES["privacy/"] = {
 <h2 id="providers">4. من يتعامل مع بياناتك أيضًا</h2>
 <ul>
 <li><strong>Convex</strong> (شركة Convex, Inc. في الولايات المتحدة) تشغّل خادمنا وقاعدة بياناتنا. تُحفظ بياناتك في الاتحاد الأوروبي (أيرلندا).</li>
-<li><strong>Google</strong> (Google LLC وGoogle Ireland Ltd) تعرض الإعلانات كما في القسم 3.</li>
+<li><strong>Google</strong> (Google LLC وGoogle Ireland Ltd) تعرض الإعلانات كما في القسم 3. وإذا اخترت المتابعة باستخدام Google، فهي تسجّل دخولك أيضًا، وتعرف أنك تستخدم هذا التطبيق، ويصلها عنوانك على الإنترنت. وتقول Google إن برنامج تسجيل الدخول الخاص بها قد يجمع أيضًا رقم هاتفك وموقعك التقريبي ومعرّف جهازك وطريقة استخدامك له، لتسجيل دخولك ولتحليلاتها الخاصة. لا يصلنا شيء من ذلك.</li>
 <li><strong>RevenueCat</strong> (شركة RevenueCat, Inc. في الولايات المتحدة) تتحقق من المشتريات مع Apple وتخبر خادمنا بما تملكه. لا يتصل بها التطبيق إلا عندما تفتح إحدى شاشات المتجر، أو عند تشغيله ما دامت هناك عملية شراء تنتظر التأكيد. يصلها معرّف عشوائي، وتفاصيل أساسية مثل طراز جهازك وإصدار iOS وإصدار التطبيق ولغاتك، وبلد حسابك في App Store، وما اشتريته. وكأي خدمة على الإنترنت، يصلها أيضًا عنوانك على الإنترنت، وقد يدل على بلدك. ولا يصلها اسمك ولا بطاقتك أبدًا.</li>
-<li><strong>Apple</strong> تتولى الدفع عند الشراء وتوزّع التطبيق وتقدّم خدمة App Attest، وهي الفحص الموضّح في القسم 1. إذا لم يتوفر الفحص على جهازك، يمكنك اللعب رغم ذلك. وإذا اخترت مشاركة التحليلات مع مطوري التطبيقات في إعدادات جهازك، ترسل Apple إلينا تقارير أعطال مجهولة الهوية. يمكنك إيقاف ذلك من الإعدادات › الخصوصية والأمن › التحليلات والتحسينات.</li>
+<li><strong>Apple</strong> تتولى الدفع عند الشراء وتوزّع التطبيق وتقدّم خدمة App Attest، وهي الفحص الموضّح في القسم 1. إذا لم يتوفر الفحص على جهازك، يمكنك اللعب رغم ذلك. وإذا اخترت المتابعة باستخدام Apple، فهي تسجّل دخولك أيضًا، ثم تخبرنا إذا أوقفت استخدام حساب Apple مع التطبيق أو حذفته، فنحذف حسابك في التطبيق. وإذا كنت قد ربطت Google أيضًا، نحذف المعرّف من Apple فقط. وإذا اخترت مشاركة التحليلات مع مطوري التطبيقات في إعدادات جهازك، ترسل Apple إلينا تقارير أعطال مجهولة الهوية. يمكنك إيقاف ذلك من الإعدادات › الخصوصية والأمن › التحليلات والتحسينات.</li>
 <li><strong>GitHub</strong> (شركة GitHub, Inc. في الولايات المتحدة) تستضيف هذا الموقع، ومنه الصفحة التي يفتحها رابط مشارَك أو دعوة غرفة حين لا يكون التطبيق مثبتًا. تسجّل GitHub عناوين الإنترنت للزوار لأغراض الأمان، ولا نطّلع على هذه السجلات.</li>
 </ul>
 <p>التذكيرات اليومية تُجدول على جهازك، ولا يُرسل إلينا أي رمز للإشعارات.</p>
@@ -237,7 +240,7 @@ PAGES["privacy/"] = {
 <h2 id="bases">5. الأسس النظامية</h2>
 <p>حين تطلب قوانين مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، أو نظام حماية البيانات الشخصية في المملكة العربية السعودية، أساسًا نظاميًا، فإننا نعتمد على:</p>
 <ul>
-<li><strong>تقديم الخدمة التي طلبتها</strong>: دخول الضيف واللغة والمباريات والتقدّم وغرف الأصدقاء ومباريات التصنيف والمشتريات؛</li>
+<li><strong>تقديم الخدمة التي طلبتها</strong>: تسجيل الدخول واللغة والمباريات والتقدّم وغرف الأصدقاء ومباريات التصنيف والمشتريات؛</li>
 <li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة (بما في ذلك فحص التطبيق وحدود الدخول وحالة الاتصال)، ومنع إساءة الاستخدام، وإصلاح الأعطال، والاستفادة من الآراء والبلاغات التي تختار إرسالها، وحساب أرقام إجمالية بلا معرّفات لاختيار الألغاز وتحسين التطبيق؛</li>
 <li><strong>الموافقة</strong> على الإعلانات حيث يشترطها القانون، ويمكنك سحبها متى شئت (القسم 3).</li>
 </ul>
@@ -245,18 +248,19 @@ PAGES["privacy/"] = {
 <h2 id="keep">6. مدة الحفظ وكيفية الحذف</h2>
 <p>نحفظ بياناتك حتى تحذف حسابك، ما عدا الآراء والبلاغات التي نحذفها بعد 90 يومًا. لحذف حسابك، افتح التطبيق واذهب إلى <strong>الإعدادات › الحساب › حذف الحساب</strong> (انظر <a href="../delete-account/">حذف حسابك</a>).</p>
 <ul>
-<li>يُحذف دخولك وملفك فورًا.</li>
+<li>يُحذف دخولك وملفك فورًا، ومعهما المعرّف من Apple أو Google. وإذا كنت قد ربطت Apple، فستطلب منك التأكيد، ونلغي إذن التطبيق لديها. وإذا تعذر ذلك، يوضح لك التطبيق كيف تزيله من إعدادات جهازك.</li>
 <li>تُحذف مبارياتك ونتائجك وإحصاءاتك ونقاط تصنيفك وتقدّمك خلال 30 يومًا، وتخرج من لوحة الترتيب.</li>
 <li>يُحذف أيضًا خلال 30 يومًا سجلنا لما تملكه وما أرسلته من آراء وبلاغات، ونطلب من RevenueCat حذف سجلها. وتحتفظ Apple بسجلها الخاص بمشترياتك.</li>
 <li><strong>حذف حسابك لا يلغي الاشتراك.</strong> ألغِه من إعدادات App Store، وإلا فستستمر Apple في تحصيل رسومه.</li>
 <li>قد يبقى أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك.</li>
 <li>تبقى الأرقام الإجمالية التي حسبناها من قبل (القسم 1)، وهي لا تحمل أي معرّف.</li>
 </ul>
-<p>إذا حذفت التطبيق دون حذف حسابك أولًا، تبقى مبارياتك على خادمنا مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد.</p>
+<p>إذا حذفت التطبيق دون حذف حسابك أولًا، تبقى مبارياتك على خادمنا مرتبطة بحساب ضيف عشوائي لا يحدد هوية أحد، أو، إذا كنت قد ربطت Apple أو Google، بالمعرّف الذي منحتنا إياه. ويمكنك عندها تسجيل الدخول من جديد على أي هاتف وحذفها.</p>
 
 <h2 id="children">7. الأطفال</h2>
-<p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة. وإذا ذكرت أن عمرك بين 13 و17 سنة، نخبر Google بذلك لتطبّق حمايتها للمراهقين. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
+<p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب، ويسألك التطبيق عن فئتك العمرية قبل أن ينشئ أي حساب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا ينشئ لك حساب ضيف. وتبقى على الجهاز علامة لا تُرسل إلينا أبدًا، كي لا يسألك التطبيق مرة أخرى. ولا نحتفظ عن علم ببيانات أطفال دون 13 سنة. وإذا ذكرت أن عمرك بين 13 و17 سنة، يطلب التطبيق موافقة أحد والديك أو وليّك قبل أن تلعب، ولا نحتفظ بسجل لهذه الموافقة. كل اللاعبين يرون إعلانات غير مخصّصة، ونطلب من Google تطبيق حمايتها للمراهقين على جميع اللاعبين، فلا تعرف منّا فئتك العمرية. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
 <p>في بعض البلدان يجب أن يكون عمرك أكثر من 13 سنة لتوافق بنفسك على استخدام بياناتك: حتى 16 سنة في بعض دول الاتحاد الأوروبي، وحتى 18 سنة في مصر والمملكة العربية السعودية. إذا كنت أصغر من ذلك، فاطلب من أحد والديك أو وليّك أن يوافق قبل أن تلعب، وأن يختار عنك إذا ظهر نموذج موافقة Google على الإعلانات. وإذا كنت تعتقد أن طفلًا دون 13 سنة يلعب، فراسلنا.</p>
+<p><strong>الفئة العمرية من Apple.</strong> حين تُبلغ Apple التطبيق بأن القانون يتطلب ذلك، كما في بعض الولايات الأمريكية، يطلب التطبيق من Apple أيضًا فئتك العمرية: أقل من 13، أو من 13 إلى 17، أو 18 فأكثر. ولا يصلنا تاريخ ميلادك أبدًا. إذا كانت الفئة التي تذكرها Apple أصغر من إجابتك، يطلب منك التطبيق أن تختار فئتك العمرية مرة أخرى أو تصحّح عمرك في حساب Apple. وإذا كانت الفئة أقل من 13، يتوقف التطبيق ولا تبقى إلا العلامة المذكورة أعلاه. يستخدم التطبيق هذه الفئة أثناء إعداد اللعبة فقط، على جهازك. ولا نحفظها ولا نرسلها إلى خادمنا ولا نشاركها مع Google. ما نحفظه هو إجابتك أنت: هل عمرك 18 سنة أو أكثر أم لا.</p>
 
 <h2 id="rights">8. حقوقك</h2>
 <p>يمكنك استخدام هذه الحقوق أينما كنت تعيش:</p>
@@ -267,7 +271,7 @@ PAGES["privacy/"] = {
 <li><strong>الاعتراض</strong> على ما نستخدمه بناءً على مصلحتنا المشروعة، أو طلب <strong>تقييد</strong> استخدامنا لبياناتك.</li>
 <li><strong>سحب الموافقة</strong> على الإعلانات متى شئت (القسم 3). ولا يؤثر ذلك في ما تم قبله.</li>
 </ul>
-<p>لاستخدام هذه الحقوق، راسلنا (القسم 11). نرد خلال شهر واحد، أو خلال 45 يومًا في الولايات المتحدة، ونخبرك إذا سمح لنا القانون بوقت أطول واحتجنا إليه. الطلب مجاني، ولن نعاملك بشكل مختلف بسببه. حساب الضيف لا يحدد هوية أحد، لذلك قد نطلب تفاصيل عن مبارياتك لنعثر على حسابك. وإذا لم نتمكن من معرفته، فقد لا نستطيع تنفيذ الطلب المرسل بالبريد، لكن يمكنك حذف الحساب بنفسك من التطبيق.</p>
+<p>لاستخدام هذه الحقوق، راسلنا (القسم 11). نرد خلال شهر واحد، أو خلال 45 يومًا في الولايات المتحدة، ونخبرك إذا سمح لنا القانون بوقت أطول واحتجنا إليه. الطلب مجاني، ولن نعاملك بشكل مختلف بسببه. حسابك لا يحمل اسمك ولا بريدك، لذلك قد نطلب تفاصيل عن مبارياتك لنعثر على حسابك. وإذا لم نتمكن من معرفته، فقد لا نستطيع تنفيذ الطلب المرسل بالبريد، لكن يمكنك حذف الحساب بنفسك من التطبيق.</p>
 <p>لا نتخذ قرارات تعتمد على المعالجة الآلية وحدها وتترتب عليها آثار قانونية أو آثار كبيرة مشابهة عليك.</p>
 <p><strong>الشكاوى.</strong> إذا رأيت أننا أخطأنا في التعامل مع بياناتك، فراسلنا واذكر أنها شكوى. نؤكد لك استلامها خلال 30 يومًا، وننظر فيها دون تأخير غير مبرر، ونخبرك بالنتيجة.</p>
 <p>ويمكنك أيضًا تقديم شكوى إلى جهة حماية البيانات في بلدك، مثل مركز حماية البيانات الشخصية في مصر، أو الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) في المملكة العربية السعودية، أو <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">الجهة المختصة في بلدك بالاتحاد الأوروبي</a>، أو مكتب مفوض المعلومات (ICO) في المملكة المتحدة.</p>
@@ -275,7 +279,7 @@ PAGES["privacy/"] = {
 
 <h2 id="security">9. الأمان</h2>
 <p>كل الاتصالات بين التطبيق وخادمنا مشفّرة. يُحفظ دخول الضيف في سلسلة المفاتيح على جهازك، ولا يحفظ الخادم إلا كلمة مرور مشفّرة. الخادم، لا التطبيق، هو من يحدد نتائج المباريات والنقاط. لا يصل إلى خادم الإنتاج إلا المطوّر، وهذا الوصول محمي بالتحقق متعدد العوامل.</p>
-<p>إذا حدث اختراق للبيانات قد يعرّضك للخطر، فسنبلغ الجهات المختصة واللاعبين المتأثرين كما يطلب القانون، بما في ذلك إبلاغ الجهة المختصة خلال 72 ساعة حيث تسري اللائحة العامة لحماية البيانات في الاتحاد الأوروبي أو المملكة المتحدة. ولأننا لا نملك وسيلة تواصل مع الضيوف، سنخبرك على هذا الموقع، وداخل التطبيق حيث أمكن. وللإبلاغ عن مشكلة أمنية، راسلنا (القسم 11).</p>
+<p>إذا حدث اختراق للبيانات قد يعرّضك للخطر، فسنبلغ الجهات المختصة واللاعبين المتأثرين كما يطلب القانون، بما في ذلك إبلاغ الجهة المختصة خلال 72 ساعة حيث تسري اللائحة العامة لحماية البيانات في الاتحاد الأوروبي أو المملكة المتحدة. ولأننا لا نملك وسيلة تواصل مع اللاعبين، سنخبرك على هذا الموقع، وداخل التطبيق حيث أمكن. وللإبلاغ عن مشكلة أمنية، راسلنا (القسم 11).</p>
 
 <h2 id="changes">10. التغييرات على هذه السياسة</h2>
 <p>إذا غيّرنا هذه السياسة، سنحدّث التاريخ في أعلاها. وإذا أثّر التغيير على ما نجمعه أو طريقة استخدامه، سنخبرك داخل التطبيق أولًا.</p>
@@ -297,8 +301,9 @@ PAGES["terms/"] = {
 <h2 id="who">1. Who can play</h2>
 <p>You must be 13 or older. If you are under the age of majority where you live, a parent or guardian must agree to these terms for you.</p>
 
-<h2 id="account">2. Your guest account</h2>
-<p>The app signs you in as a guest with a random username and password kept on your device. Your games belong to that guest. If you lose or reset your device, or sign out, you may lose access to your games, ratings and progress, and we cannot recover them because we do not know who you are.</p>
+<h2 id="account">2. Your account</h2>
+<p>The app signs you in as a guest with a random username and password kept on your device. Your games belong to that guest. If you lose or reset your device, or sign out as a guest, you lose access to your games, ratings and progress, and we cannot recover them because we do not know who you are.</p>
+<p>To avoid that, you can connect Apple or Google in <strong>Settings › Account</strong>. You can then open the same games on another phone by signing in. Keep that account safe: whoever can sign in with it can open your games. Games of two players are never joined: opening the games of an account on a phone deletes the guest that was there, after the app asks you.</p>
 
 <h2 id="play">3. The game</h2>
 <p>Unveiled FC has two games, Footsteps and “Who am I?”, with solo matches, a daily puzzle, friend rooms and ranked matches for each. Our server decides every result, score, rating and limit. Free players can start a limited number of solo and ranked games each day and see ads.</p>
@@ -327,7 +332,7 @@ PAGES["terms/"] = {
 </ul>
 <p><strong>Price and payment.</strong> The app shows the price, and the length of a subscription, before you buy. Apple takes the payment from your Apple Account when you confirm, and Apple’s terms apply to the payment.</p>
 <p><strong>Renewal and cancelling.</strong> A subscription renews for the same period unless you cancel it at least 24 hours before the current period ends. Manage or cancel it in your App Store settings. After you cancel, Pro stays on until the end of the period you paid for. Deleting the app, signing out, deleting your account or buying Pro lifetime does not cancel a subscription: you need to cancel it yourself.</p>
-<p><strong>Restoring.</strong> Purchases belong to the Apple Account that made them. On a new device or guest account, open <strong>Settings › Subscription</strong> and tap <strong>Restore purchase</strong>. A purchase works for one guest account at a time.</p>
+<p><strong>Restoring.</strong> Purchases belong to the Apple Account that made them. On a new device or account in the app, open <strong>Settings › Subscription</strong> and tap <strong>Restore purchase</strong>. A purchase works for one player at a time.</p>
 <p><strong>Refunds.</strong> Apple handles refunds at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. This does not limit any right to cancel or be refunded that the law where you live gives you. In the EU and the UK, that can include cancelling a purchase or a subscription within 14 days. Apple handles that too, in the purchase history of your Apple Account. If Apple does not solve it, email us and we will help you with your request.</p>
 <p>What you buy has no cash value and cannot be sold or passed to someone else.</p>
 
@@ -357,8 +362,9 @@ PAGES["terms/"] = {
 <h2 id="who">1. من يمكنه اللعب</h2>
 <p>يجب أن يكون عمرك 13 سنة أو أكثر. وإذا كنت دون سن الرشد في بلدك، فيجب أن يوافق أحد والديك أو وليّك على هذه الشروط نيابة عنك.</p>
 
-<h2 id="account">2. حساب الضيف</h2>
-<p>يسجّل التطبيق دخولك كضيف باسم مستخدم وكلمة مرور عشوائيين محفوظين على جهازك، ومبارياتك تتبع هذا الضيف. إذا فقدت جهازك أو أعدت ضبطه أو سجّلت الخروج، فقد تفقد الوصول إلى مبارياتك ونقاط تصنيفك وتقدّمك، ولا يمكننا استعادتها لأننا لا نعرف هويتك.</p>
+<h2 id="account">2. حسابك</h2>
+<p>يسجّل التطبيق دخولك كضيف باسم مستخدم وكلمة مرور عشوائيين محفوظين على جهازك، ومبارياتك تتبع هذا الضيف. إذا فقدت جهازك أو أعدت ضبطه أو سجّلت الخروج كضيف، فستفقد الوصول إلى مبارياتك ونقاط تصنيفك وتقدّمك، ولا يمكننا استعادتها لأننا لا نعرف هويتك.</p>
+<p>لتجنب ذلك، يمكنك ربط Apple أو Google من <strong>الإعدادات › الحساب</strong>، ثم فتح المباريات نفسها على هاتف آخر بتسجيل الدخول. حافظ على أمان ذلك الحساب: من يستطيع تسجيل الدخول به يستطيع فتح مبارياتك. لا تُدمج مباريات لاعبَين أبدًا: فتح مباريات حساب على هاتف يحذف الضيف الموجود عليه، بعد أن يسألك التطبيق.</p>
 
 <h2 id="play">3. اللعبة</h2>
 <p>في لاعب الظل لعبتان، مشوار نجم واكتشف النجم، ولكل منهما مباريات فردية ولغز يومي وغرف أصدقاء ومباريات تصنيف. خادمنا هو من يحدد كل نتيجة ونقطة وتصنيف وحد. يبدأ اللاعب المجاني عددًا محدودًا من المباريات الفردية ومباريات التصنيف كل يوم ويرى إعلانات.</p>
@@ -387,7 +393,7 @@ PAGES["terms/"] = {
 </ul>
 <p><strong>السعر والدفع.</strong> يعرض التطبيق السعر، ومدة الاشتراك، قبل الشراء. تخصم Apple المبلغ من حسابك لديها عند تأكيد الشراء، وتسري شروط Apple على الدفع.</p>
 <p><strong>التجديد والإلغاء.</strong> يتجدد الاشتراك لمدة مماثلة ما لم تلغه قبل انتهاء الفترة الحالية بـ 24 ساعة على الأقل. يمكنك إدارته أو إلغاؤه من إعدادات App Store. بعد الإلغاء، يبقى برو مفعّلًا حتى نهاية الفترة التي دفعت ثمنها. حذف التطبيق أو تسجيل الخروج أو حذف حسابك أو شراء برو مدى الحياة لا يلغي الاشتراك: عليك أن تلغيه بنفسك.</p>
-<p><strong>الاستعادة.</strong> المشتريات تخص حساب Apple الذي اشتراها. على جهاز جديد أو حساب ضيف جديد، افتح <strong>الإعدادات › الاشتراك</strong> واضغط <strong>استعادة الشراء</strong>. يعمل الشراء مع حساب ضيف واحد في كل مرة.</p>
+<p><strong>الاستعادة.</strong> المشتريات تخص حساب Apple الذي اشتراها. على جهاز جديد أو حساب جديد في التطبيق، افتح <strong>الإعدادات › الاشتراك</strong> واضغط <strong>استعادة الشراء</strong>. يعمل الشراء مع لاعب واحد في كل مرة.</p>
 <p><strong>استرداد المبلغ.</strong> تتولى Apple طلبات الاسترداد على <a href="https://reportaproblem.apple.com/" dir="ltr">reportaproblem.apple.com</a>. ولا يحدّ ذلك من أي حق في الإلغاء أو الاسترداد يمنحك إياه القانون حيث تعيش. وقد يشمل ذلك في الاتحاد الأوروبي والمملكة المتحدة إلغاء الشراء أو الاشتراك خلال 14 يومًا. وتتولى Apple ذلك أيضًا، من سجل المشتريات في حسابك لدى Apple. وإذا لم تحل Apple المشكلة، فراسلنا وسنساعدك في طلبك.</p>
 <p>ما تشتريه لا قيمة نقدية له، ولا يجوز بيعه أو نقله إلى شخص آخر.</p>
 
@@ -425,7 +431,8 @@ PAGES["support/"] = {
 </ul>
 <h2 id="faq">Common questions</h2>
 <h3>I changed or reset my phone and my games are gone.</h3>
-<p>You play as a guest, and the guest lives on your device. Without it, we cannot find your games, because we do not know who you are.</p>
+<p>If you connected Apple or Google, start the app and choose <strong>I already have an account</strong> after the age question. Your games open on the new phone.</p>
+<p>If you played only as a guest, the guest lived on your old device. Without it, we cannot find your games, because we do not know who you are. To keep your games next time, connect an account in <strong>Settings › Account</strong>.</p>
 <h3>How do I delete my account?</h3>
 <p>In the app, go to <strong>Settings › Account › Delete account</strong>. <a href="../delete-account/">More about deleting your account</a>.</p>
 <h3>How do I change my ad choices?</h3>
@@ -455,7 +462,8 @@ PAGES["support/"] = {
 </ul>
 <h2 id="faq">أسئلة شائعة</h2>
 <h3>غيّرت هاتفي أو أعدت ضبطه واختفت مبارياتي.</h3>
-<p>تلعب كضيف، والضيف محفوظ على جهازك. وبدونه لا يمكننا العثور على مبارياتك لأننا لا نعرف هويتك.</p>
+<p>إذا كنت قد ربطت Apple أو Google، فشغّل التطبيق واختر <strong>لديّ حساب بالفعل</strong> بعد سؤال العمر، وستفتح مبارياتك على الهاتف الجديد.</p>
+<p>وإذا كنت تلعب كضيف فقط، فالضيف كان محفوظًا على جهازك القديم، وبدونه لا يمكننا العثور على مبارياتك لأننا لا نعرف هويتك. لتحتفظ بمبارياتك في المرة القادمة، اربط حسابًا من <strong>الإعدادات › الحساب</strong>.</p>
 <h3>كيف أحذف حسابي؟</h3>
 <p>في التطبيق، اذهب إلى <strong>الإعدادات › الحساب › حذف الحساب</strong>. <a href="../delete-account/">المزيد عن حذف الحساب</a>.</p>
 <h3>كيف أغيّر خيارات الإعلانات؟</h3>
@@ -483,11 +491,11 @@ PAGES["delete-account/"] = {
 <ol>
 <li>Open Unveiled FC.</li>
 <li>Go to <strong>Settings › Account</strong>.</li>
-<li>Tap <strong>Delete account</strong>, then confirm.</li>
+<li>Tap <strong>Delete account</strong>, then confirm. If you connected Apple, it asks you to confirm too.</li>
 </ol>
 <h2 id="what">What is deleted</h2>
 <ul>
-<li>Your sign-in and profile (age group and language): immediately.</li>
+<li>Your sign-in, including any ID from Apple or Google, and profile (age group and language): immediately.</li>
 <li>Your games, daily results, statistics, ratings and progress: within 30 days.</li>
 <li>Our record of what you bought, and any feedback and reports you sent: within 30 days. We also ask RevenueCat, which checks purchases for us, to delete its record.</li>
 <li>Your nickname, kit and settings on the device: when you delete the app.</li>
@@ -495,7 +503,8 @@ PAGES["delete-account/"] = {
 <p>Two things may remain on our server: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you. Totals we have already counted, such as how many people joined on a day, also stay. They hold no ID. Deleting cannot be undone.</p>
 <p><strong>Have a subscription?</strong> Deleting your account does not cancel it. Cancel it in your App Store settings, or Apple keeps charging for it. Apple keeps its own record of your purchases.</p>
 <h2 id="no-app">If you no longer have the app</h2>
-<p>Your games are linked only to a random guest account that names no one. Because we do not know who you are, we cannot find that account without the device it was made on. Reinstall the app on the same device to delete it, or contact us.</p>
+<p>If you connected Apple or Google, install the app on any phone, choose <strong>I already have an account</strong>, sign in, and delete your account.</p>
+<p>If you played only as a guest, your games are linked to a random account that names no one. Because we do not know who you are, we cannot find it without the device it was made on. Reinstall the app on the same device to delete it, or contact us.</p>
 {CONTACT_EN}
 """),
     "ar": ("حذف حسابك", "كيف تحذف حسابك في لاعب الظل وما الذي يُحذف.", f"""
@@ -504,11 +513,11 @@ PAGES["delete-account/"] = {
 <ol>
 <li>افتح لاعب الظل.</li>
 <li>اذهب إلى <strong>الإعدادات › الحساب</strong>.</li>
-<li>اضغط <strong>حذف الحساب</strong>، ثم أكّد.</li>
+<li>اضغط <strong>حذف الحساب</strong>، ثم أكّد. وإذا كنت قد ربطت Apple، فستطلب منك التأكيد أيضًا.</li>
 </ol>
 <h2 id="what">ما الذي يُحذف</h2>
 <ul>
-<li>دخولك وملفك (الفئة العمرية واللغة): فورًا.</li>
+<li>دخولك، ومعه أي معرّف من Apple أو Google، وملفك (الفئة العمرية واللغة): فورًا.</li>
 <li>مبارياتك ونتائجك اليومية وإحصاءاتك ونقاط تصنيفك وتقدّمك: خلال 30 يومًا.</li>
 <li>سجلنا لما اشتريته، وما أرسلته من آراء وبلاغات: خلال 30 يومًا. ونطلب أيضًا من RevenueCat، التي تتحقق من المشتريات لنا، حذف سجلها.</li>
 <li>لقبك وقميصك وإعداداتك على الجهاز: عند حذف التطبيق.</li>
@@ -516,7 +525,8 @@ PAGES["delete-account/"] = {
 <p>قد يبقى على خادمنا أمران: النسخة المشفّرة من كلمة مرور الضيف العشوائية، ونقاطك النهائية في نتيجة منافس لعبت ضده في التصنيف. ولا يمكن ربط أي منهما بك. وتبقى أيضًا الأرقام الإجمالية التي حسبناها من قبل، مثل عدد من انضموا في يوم ما، وهي لا تحمل أي معرّف. لا يمكن التراجع عن الحذف.</p>
 <p><strong>لديك اشتراك؟</strong> حذف حسابك لا يلغيه. ألغِه من إعدادات App Store، وإلا فستستمر Apple في تحصيل رسومه. وتحتفظ Apple بسجلها الخاص بمشترياتك.</p>
 <h2 id="no-app">إذا لم يعد التطبيق لديك</h2>
-<p>مبارياتك مرتبطة فقط بحساب ضيف عشوائي لا يحدد هوية أحد. ولأننا لا نعرف هويتك، لا يمكننا العثور على هذا الحساب دون الجهاز الذي أُنشئ عليه. أعد تثبيت التطبيق على الجهاز نفسه لحذفه، أو تواصل معنا.</p>
+<p>إذا كنت قد ربطت Apple أو Google، فثبّت التطبيق على أي هاتف، واختر <strong>لديّ حساب بالفعل</strong>، وسجّل الدخول، ثم احذف حسابك.</p>
+<p>وإذا كنت تلعب كضيف فقط، فمبارياتك مرتبطة بحساب عشوائي لا يحدد هوية أحد. ولأننا لا نعرف هويتك، لا يمكننا العثور عليه دون الجهاز الذي أُنشئ عليه. أعد تثبيت التطبيق على الجهاز نفسه لحذفه، أو تواصل معنا.</p>
 {CONTACT_AR}
 """),
 }

@@ -36,7 +36,7 @@
 <div class="note">
 <h2>The short version</h2>
 <ul>
-<li>You play as a <strong>guest</strong>. The app makes a random username and password for you. We never ask for your name, email, phone number or birth date.</li>
+<li>You play as a <strong>guest</strong>. The app makes a random username and password for you. If you like, you can connect Apple or Google, so you can open your games on another phone. We never keep your name, email, phone number or birth date.</li>
 <li>We keep whether you are 18 or over, your app language, and your games with the scores, ratings and progress that come from them.</li>
 <li>In friend rooms and ranked, other players see your scores but <strong>never a name</strong>. There is no chat.</li>
 <li>Your nickname, kit and settings stay <strong>on your device</strong>.</li>
@@ -52,6 +52,7 @@
 <thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Where</th></tr></thead>
 <tbody>
 <tr><th scope="row">Guest sign-in</th><td>A random username and password the app creates, so the server knows which games are yours. We store the password only in scrambled (hashed) form.</td><td>Your device (Keychain) and our server</td></tr>
+<tr><th scope="row">Apple or Google sign-in (only if you connect it)</th><td>The ID that Apple or Google gives us for you, so you can open your games on another phone. The app asks Apple for no name and no email. Google sends your name, email and picture along with its ID; our server does not read or keep them. Once you connect, the random guest username and password are deleted.</td><td>Our server. Your device (Keychain) keeps only which one you connected</td></tr>
 <tr><th scope="row">Age group</th><td>Whether you are 18 or over, so the app can treat players under 18 appropriately. We never keep your birth date or exact age.</td><td>Our server</td></tr>
 <tr><th scope="row">App language</th><td>English or Arabic, so clues and names arrive in your language.</td><td>Our server</td></tr>
 <tr><th scope="row">Your games</th><td>Matches (solo, daily, friend room and ranked), rounds, guesses, points, daily puzzle results, statistics, how many free and ranked games you started today, and when each happened. The server uses them to run each game fairly, show your history and statistics, and apply the daily limits.</td><td>Our server</td></tr>
@@ -61,9 +62,9 @@
 <tr><th scope="row">Connection status</th><td>In a room or ranked, when the app last contacted us and whether you are away, so a match does not wait for someone who has left. The time of last contact is deleted shortly after you leave.</td><td>Our server</td></tr>
 <tr><th scope="row">App check and sign-in limits</th><td>To stop floods of fake accounts, the server may use Apple’s App Attest to check that a sign-in comes from a genuine copy of the app. It checks a one-time key and certificate and does not store them. A random code for the check is deleted within minutes, and we keep only daily totals of the results. The server also limits sign-ins from the same internet address: our database keeps a group number shared by very many addresses, not the address itself.</td><td>Our server</td></tr>
 <tr><th scope="row">Extra-game codes</th><td>If the app offers an extra game for watching an ad, it uses a single-use code. Google confirms to our server that the ad finished. The code names no one.</td><td>Our server</td></tr>
-<tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We also count how many people own each, as a number only. We never receive your card, your name or your Apple Account.</td><td>Our server and RevenueCat (section 4)</td></tr>
-<tr><th scope="row">Feedback and reports</th><td>If you send feedback, a problem or a mistake: its type, what you write (up to 500 characters), the date, your app version and language, your guest account’s random ID and, for a mistake, the reason you chose and the game and puzzle. We use it to fix and improve the app. Please don’t write personal details in it. We cannot reply, because we do not know who you are.</td><td>Our server, for 90 days</td></tr>
-<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are, how many joined and how many played each day, which language they use, how many matches were played in each game and mode, and how often a puzzle was solved. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles and improve the app.</td><td>Our server</td></tr>
+<tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We also count how many people own each, as a number only. We never receive your card or your name, or which Apple Account paid.</td><td>Our server and RevenueCat (section 4)</td></tr>
+<tr><th scope="row">Feedback and reports</th><td>If you send feedback, a problem or a mistake: its type, what you write (up to 500 characters), the date, your app version and language, your account’s random ID in the app and, for a mistake, the reason you chose and the game and puzzle. We use it to fix and improve the app. Please don’t write personal details in it. We cannot reply, because we have no contact details for you.</td><td>Our server, for 90 days</td></tr>
+<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are, how many joined and how many played each day, which language they use, how many play as a guest or have connected Apple or Google, how many matches were played in each game and mode, and how often a puzzle was solved. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles and improve the app.</td><td>Our server</td></tr>
 <tr><th scope="row">Nickname, kit and settings</th><td>Your nickname, kit colours, game settings, appearance and reminder time.</td><td>Your device only, never sent to us</td></tr>
 </tbody>
 </table></div>
@@ -86,9 +87,9 @@
 <h2 id="providers">4. Who else handles your data</h2>
 <ul>
 <li><strong>Convex</strong> (Convex, Inc., United States) runs our server and database. Your data is stored in the European Union (Ireland).</li>
-<li><strong>Google</strong> (Google LLC and Google Ireland Ltd) shows ads, as described in section 3.</li>
+<li><strong>Google</strong> (Google LLC and Google Ireland Ltd) shows ads, as described in section 3. If you choose Continue with Google, it also signs you in, and it learns that you use this app and sees your internet address. Google says its sign-in software can also collect your phone number, approximate location, a device ID and how you use it, for signing you in and for its own analytics. We do not receive any of that.</li>
 <li><strong>RevenueCat</strong> (RevenueCat, Inc., United States) checks purchases with Apple and tells our server what you own. The app contacts it only when you open a store screen, or at launch while a purchase is still waiting to be confirmed. It receives a random ID, basic details such as your device model, iOS version, app version and languages, your App Store country, and what you bought. As with any internet service, it also receives your internet address, which can show your country. It never receives your name or card.</li>
-<li><strong>Apple</strong> takes payments for purchases, distributes the app and provides App Attest, the check described in section 1. If the check is not available on your device, you can still play. If you chose to share analytics with app developers in your iPhone or iPad settings, Apple sends us anonymous crash reports. You can turn this off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</li>
+<li><strong>Apple</strong> takes payments for purchases, distributes the app and provides App Attest, the check described in section 1. If the check is not available on your device, you can still play. If you choose Continue with Apple, it also signs you in. It then tells us if you stop using your Apple Account with the app or delete it, and we delete your account in the app. If you also connected Google, we delete only the ID from Apple. If you chose to share analytics with app developers in your iPhone or iPad settings, Apple sends us anonymous crash reports. You can turn this off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</li>
 <li><strong>GitHub</strong> (GitHub, Inc., United States) hosts this website, including the page a shared link or room invite opens when the app is not installed. GitHub logs visitors’ internet addresses for security. We do not see those logs.</li>
 </ul>
 <p>Daily reminders are scheduled on your device. No push notification token is sent to us.</p>
@@ -98,7 +99,7 @@
 <h2 id="bases">5. Legal bases</h2>
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
 <ul>
-<li><strong>providing the service you asked for</strong>: your guest sign-in, language, games, progress, friend rooms, ranked and purchases;</li>
+<li><strong>providing the service you asked for</strong>: your sign-in, language, games, progress, friend rooms, ranked and purchases;</li>
 <li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, fixing crashes, using the feedback and reports you choose to send, and counting totals without IDs to choose puzzles and improve the app;</li>
 <li><strong>consent</strong> for ads where the law requires it, which you can withdraw any time (section 3).</li>
 </ul>
@@ -106,18 +107,19 @@
 <h2 id="keep">6. How long we keep it and how to delete it</h2>
 <p>We keep your data until you delete your account, except feedback and reports, which we delete after 90 days. To delete your account, open the app and go to <strong>Settings › Account › Delete account</strong> (see <a href="../delete-account/">Delete your account</a>).</p>
 <ul>
-<li>Your sign-in and profile are deleted immediately.</li>
+<li>Your sign-in and profile are deleted immediately, including the ID from Apple or Google. If you connected Apple, it asks you to confirm, and we cancel the app’s permission with Apple. If that does not work, the app tells you how to remove it in your iPhone settings.</li>
 <li>Your games, results, statistics, ratings and progress are deleted within 30 days, and you leave the leaderboard.</li>
 <li>Our record of what you own, and any feedback and reports you sent, are also deleted within 30 days, and we ask RevenueCat to delete its record. Apple keeps its own record of your purchases.</li>
 <li><strong>Deleting your account does not cancel a subscription.</strong> Cancel it in your App Store settings, or Apple keeps charging for it.</li>
 <li>Two things may remain: the scrambled copy of the random guest password, and your final score in the result of a rival you played in ranked. Neither can be linked to you.</li>
 <li>Totals we have already counted (section 1) stay. They hold no ID.</li>
 </ul>
-<p>If you delete the app without deleting your account first, your games stay on our server, linked only to a random guest account that names no one.</p>
+<p>If you delete the app without deleting your account first, your games stay on our server, linked to a random guest account that names no one or, if you connected Apple or Google, to the ID it gave us. Then you can sign in again on any phone and delete them.</p>
 
 <h2 id="children">7. Children</h2>
-<p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. If you say you are 13 to 17, we tell Google, so that it applies its protections for teens. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
+<p>You must be 13 or older to play, and the app asks your age group before it makes any account. If you say you are under 13, the app does not let you continue and makes no guest account. A mark stays on the device, and is never sent to us, so that the app does not ask again. We do not knowingly keep data about children under 13. If you say you are 13 to 17, the app asks for a parent or guardian to agree before you play. We do not keep a record of that agreement. Every player gets non-personalised ads, and we ask Google to apply its protections for teens to every player, so it does not learn your age group from us. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
 <p>In some countries you must be older than 13 to agree to the use of your data yourself: up to 16 in parts of the European Union, and up to 18 in Egypt and Saudi Arabia. If you are younger than that, ask a parent or guardian to agree before you play, and to make the ad choice for you if Google’s consent form appears. If you believe a child under 13 is playing, email us.</p>
+<p><strong>Apple’s age range.</strong> Where Apple tells the app that the law requires it, for example in some US states, the app also asks Apple for your age range: under 13, 13 to 17, or 18 and over. We never receive your birth date. If Apple’s range is younger than your answer, the app asks you to choose your age group again or to correct your age in your Apple Account. If the range is under 13, it stops and leaves only the mark described above. The app uses the range only while you set up the game, on your device. We do not save it, send it to our server or share it with Google. What we keep is your own answer: 18 or over, or not.</p>
 
 <h2 id="rights">8. Your rights</h2>
 <p>You can use these rights wherever you live:</p>
@@ -128,7 +130,7 @@
 <li><strong>Object</strong> to uses based on our legitimate interests, or ask us to <strong>restrict</strong> how we use your data.</li>
 <li><strong>Withdraw consent</strong> for ads at any time (section 3). This does not affect what was done before.</li>
 </ul>
-<p>To use them, email us (section 11). We answer within one month, or within 45 days in the United States, and we tell you if the law allows us more time and we need it. It is free, and we will not treat you differently for asking. A guest account names no one, so we may ask for details of your games to find yours. If we still cannot tell which account is yours, we may not be able to act on an email request, but you can delete the account yourself in the app.</p>
+<p>To use them, email us (section 11). We answer within one month, or within 45 days in the United States, and we tell you if the law allows us more time and we need it. It is free, and we will not treat you differently for asking. Your account does not carry your name or email, so we may ask for details of your games to find yours. If we still cannot tell which account is yours, we may not be able to act on an email request, but you can delete the account yourself in the app.</p>
 <p>We do not make decisions based only on automated processing that have legal or similarly significant effects on you.</p>
 <p><strong>Complaints.</strong> If you think we have handled your data wrongly, email us and say it is a complaint. We confirm within 30 days that we have it, look into it without undue delay and tell you the outcome.</p>
 <p>You can also complain to your data protection authority, for example the Personal Data Protection Center in Egypt, SDAIA in Saudi Arabia, <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">the authority in your EU country</a> or the ICO in the United Kingdom.</p>
@@ -136,7 +138,7 @@
 
 <h2 id="security">9. Security</h2>
 <p>All traffic between the app and our server is encrypted. Your guest sign-in is kept in your device’s Keychain, and the server stores only a hashed password. The server, not the app, decides game results and scores. Only the developer can reach the production server, and that access is protected by multi-factor authentication.</p>
-<p>If a data breach is likely to put you at risk, we will tell the authorities and the affected players as the law requires, including the authority within 72 hours where the GDPR or the UK GDPR applies. Because we have no contact details for guests, we would tell you on this website and, where we can, in the app. To report a security problem, email us (section 11).</p>
+<p>If a data breach is likely to put you at risk, we will tell the authorities and the affected players as the law requires, including the authority within 72 hours where the GDPR or the UK GDPR applies. Because we have no contact details for players, we would tell you on this website and, where we can, in the app. To report a security problem, email us (section 11).</p>
 
 <h2 id="changes">10. Changes to this policy</h2>
 <p>If we change this policy, we will update the date at the top. If a change affects what we collect or how we use it, we will tell you in the app first.</p>
