@@ -52,7 +52,7 @@ PAGES["privacy/"] = {
     "en": ("Privacy Policy", "What Unveiled FC keeps, why, who handles it, how long it is kept and how to delete it.", f"""
 <h1>Privacy Policy</h1>
 <p class="meta">Effective date: {DATE_EN}</p>
-<p class="lead">This policy explains what the Unveiled FC app for iPhone and iPad (Arabic name: لاعب الظل; “the app”) keeps, why, who else handles it, how long it is kept and the rights you have. Unveiled FC is published by <strong>Noor El-Din Walid</strong>, an independent developer (“we”, “us”), who is responsible for your data (the data controller).</p>
+<p class="lead">This policy explains what the Unveiled FC app for iPhone and iPad (Arabic name: لاعب الظل; “the app”) keeps, why, who else handles it, how long it is kept and the rights you have. Unveiled FC (“we”, “us”) is responsible for your data. <a href="#contact">Section 11</a> says who publishes it.</p>
 
 <div class="note">
 <h2>The short version</h2>
@@ -165,6 +165,7 @@ PAGES["privacy/"] = {
 <p>If we change this policy, we will update the date at the top. If a change affects what we collect or how we use it, we will tell you in the app first.</p>
 
 <h2 id="contact">11. Contact</h2>
+<p>Unveiled FC is published by Noor El-Din Walid, an independent developer, who is the data controller.</p>
 {CONTACT_EN}
 <h3 id="eu">If you are in the EU or the UK</h3>
 <p>If you are in the European Economic Area or the United Kingdom, or you are a data protection authority there, contact us at <a href="mailto:{EMAIL}">{EMAIL}</a> about anything to do with personal data. We have no office in the EU or the UK.</p>
@@ -172,7 +173,7 @@ PAGES["privacy/"] = {
     "ar": ("سياسة الخصوصية", "ما يحفظه لاعب الظل ولماذا، ومن يتعامل معه، ومدة حفظه، وكيف تحذفه.", f"""
 <h1>سياسة الخصوصية</h1>
 <p class="meta">تاريخ السريان: {DATE_AR}</p>
-<p class="lead">توضح هذه السياسة ما يحفظه تطبيق لاعب الظل للآيفون والآيباد (الاسم الإنجليزي: Unveiled FC؛ «التطبيق») ولماذا، ومن يتعامل معه أيضًا، ومدة حفظه، وحقوقك. ينشر التطبيق <strong>نور الدين وليد</strong>، وهو مطوّر مستقل («نحن»)، وهو المسؤول عن بياناتك (المتحكم في البيانات).</p>
+<p class="lead">توضح هذه السياسة ما يحفظه تطبيق لاعب الظل للآيفون والآيباد (الاسم الإنجليزي: Unveiled FC؛ «التطبيق») ولماذا، ومن يتعامل معه أيضًا، ومدة حفظه، وحقوقك. لاعب الظل («نحن») هو المسؤول عن بياناتك. ويوضح <a href="#contact">القسم 11</a> من ينشره.</p>
 
 <div class="note">
 <h2>باختصار</h2>
@@ -285,6 +286,7 @@ PAGES["privacy/"] = {
 <p>إذا غيّرنا هذه السياسة، سنحدّث التاريخ في أعلاها. وإذا أثّر التغيير على ما نجمعه أو طريقة استخدامه، سنخبرك داخل التطبيق أولًا.</p>
 
 <h2 id="contact">11. التواصل</h2>
+<p>ناشر لاعب الظل هو نور الدين وليد، مطوّر مستقل، وهو المتحكم في البيانات.</p>
 {CONTACT_AR}
 <h3 id="eu">إذا كنت في الاتحاد الأوروبي أو المملكة المتحدة</h3>
 <p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، أو كنت جهة لحماية البيانات هناك، فتواصل معنا على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a> في كل ما يخص البيانات الشخصية. ليس لدينا مكتب في الاتحاد الأوروبي أو المملكة المتحدة.</p>
@@ -296,7 +298,7 @@ PAGES["terms/"] = {
     "en": ("Terms of Use", "The rules for using Unveiled FC.", f"""
 <h1>Terms of Use</h1>
 <p class="meta">Effective date: {DATE_EN}</p>
-<p class="lead">These terms are an agreement between you and <strong>Noor El-Din Walid</strong>, the independent developer who publishes Unveiled FC (Arabic name: لاعب الظل; “we”, “us”). By using the app you agree to them. Our <a href="../privacy/">Privacy Policy</a> explains how we handle your data.</p>
+<p class="lead">These terms are an agreement between you and Unveiled FC (Arabic name: لاعب الظل; “we”, “us”). <a href="#contact">Section 12</a> says who publishes it. By using the app you agree to them. Our <a href="../privacy/">Privacy Policy</a> explains how we handle your data.</p>
 
 <h2 id="who">1. Who can play</h2>
 <p>You must be 13 or older. If you are under the age of majority where you live, a parent or guardian must agree to these terms for you.</p>
@@ -352,12 +354,13 @@ PAGES["terms/"] = {
 <p>Follow any other agreement that applies while you use the app, such as your mobile data plan. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you. You confirm that you are not in a country that is under a U.S. Government embargo or that the U.S. Government has named a “terrorist supporting” country, and that you are not on any U.S. Government list of prohibited or restricted parties.</p>
 
 <h2 id="contact">12. Contact</h2>
+<p>Unveiled FC is published by Noor El-Din Walid, an independent developer. “We” and “us” in these terms mean this publisher.</p>
 {CONTACT_EN}
 """),
     "ar": ("شروط الاستخدام", "قواعد استخدام لاعب الظل.", f"""
 <h1>شروط الاستخدام</h1>
 <p class="meta">تاريخ السريان: {DATE_AR}</p>
-<p class="lead">هذه الشروط اتفاق بينك وبين <strong>نور الدين وليد</strong>، المطوّر المستقل الذي ينشر لاعب الظل (الاسم الإنجليزي: Unveiled FC؛ «نحن»). باستخدامك التطبيق فإنك توافق عليها. وتوضح <a href="../privacy/">سياسة الخصوصية</a> كيف نتعامل مع بياناتك.</p>
+<p class="lead">هذه الشروط اتفاق بينك وبين لاعب الظل (الاسم الإنجليزي: Unveiled FC؛ «نحن»). ويوضح <a href="#contact">القسم 12</a> من ينشره. باستخدامك التطبيق فإنك توافق عليها. وتوضح <a href="../privacy/">سياسة الخصوصية</a> كيف نتعامل مع بياناتك.</p>
 
 <h2 id="who">1. من يمكنه اللعب</h2>
 <p>يجب أن يكون عمرك 13 سنة أو أكثر. وإذا كنت دون سن الرشد في بلدك، فيجب أن يوافق أحد والديك أو وليّك على هذه الشروط نيابة عنك.</p>
@@ -413,6 +416,7 @@ PAGES["terms/"] = {
 <p>التزم بأي اتفاق آخر يسري أثناء استخدامك التطبيق، مثل باقة بيانات هاتفك. Apple وشركاتها التابعة مستفيدون من هذه الشروط بصفتهم طرفًا ثالثًا، ويحق لهم إنفاذها تجاهك. وتؤكد أنك لست في بلد خاضع لحظر من حكومة الولايات المتحدة أو تصنّفه حكومتها بلدًا «داعمًا للإرهاب»، ولست مدرجًا في أي قائمة لدى حكومة الولايات المتحدة للأطراف المحظورة أو المقيّدة.</p>
 
 <h2 id="contact">12. التواصل</h2>
+<p>ناشر لاعب الظل هو نور الدين وليد، مطوّر مستقل. وكلمة «نحن» في هذه الشروط تعني هذا الناشر.</p>
 {CONTACT_AR}
 """),
 }
