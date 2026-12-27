@@ -5,12 +5,12 @@ import sys
 
 OUT = sys.argv[1]
 BASE = "https://unveiled-fc-app.github.io/"
-DATE_EN = "26 December 2026"
-DATE_AR = "26 ديسمبر 2026"
+DATE_EN = "27 December 2026"
+DATE_AR = "27 ديسمبر 2026"
 
 EMAIL = "unveiledfc@gmail.com"
-CONTACT_EN = f'<p>Email us at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
-CONTACT_AR = f'<p>راسلنا على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a>. إذا راسلتنا، نستخدم بريدك ورسالتك للرد عليك فقط، ونحذفهما بعد إنهاء طلبك.</p>'
+CONTACT_EN = f'<p>For any issue or question, email <strong>Noor El-Din Walid</strong>, who publishes Unveiled FC, at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
+CONTACT_AR = f'<p>لأي مشكلة أو سؤال، راسل <strong>نور الدين وليد</strong>، ناشر لاعب الظل، على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a>. إذا راسلتنا، نستخدم بريدك ورسالتك للرد عليك فقط، ونحذفهما بعد إنهاء طلبك.</p>'
 
 NAV = {
     "en": [("", "Home"), ("privacy/", "Privacy Policy"), ("terms/", "Terms of Use"), ("support/", "Support")],
@@ -52,7 +52,7 @@ PAGES["privacy/"] = {
     "en": ("Privacy Policy", "What Unveiled FC keeps, why, who handles it, how long it is kept and how to delete it.", f"""
 <h1>Privacy Policy</h1>
 <p class="meta">Effective date: {DATE_EN}</p>
-<p class="lead">This policy explains what the Unveiled FC app for iPhone and iPad (Arabic name: لاعب الظل; “the app”) keeps, why, who else handles it, how long it is kept and the rights you have. Unveiled FC is published by an independent developer (“we”, “us”), who is responsible for your data.</p>
+<p class="lead">This policy explains what the Unveiled FC app for iPhone and iPad (Arabic name: لاعب الظل; “the app”) keeps, why, who else handles it, how long it is kept and the rights you have. Unveiled FC is published by <strong>Noor El-Din Walid</strong>, an independent developer (“we”, “us”), who is responsible for your data (the data controller).</p>
 
 <div class="note">
 <h2>The short version</h2>
@@ -97,7 +97,7 @@ PAGES["privacy/"] = {
 <p>Other players never see your nickname or what you guessed, though in a live match they see who won each round. Players cannot send each other messages in the app. A room invite contains only the room’s code, and you choose who gets it.</p>
 
 <h2 id="not">2. What we do not collect</h2>
-<p>No real name, email, phone number, birth date, payment card, contacts, photos or precise location. No advertising identifier (IDFA): the app never asks for permission to track. No analytics or tracking tools. We do not sell your data or use it for advertising profiles. Only the providers in section 4 handle it for us, and other players see only what section 1 lists.</p>
+<p>No real name, email, phone number, birth date, payment card, contacts, photos or precise location. No advertising identifier (IDFA): the app never asks for permission to track. No analytics or tracking tools. We do not sell your data or use it for advertising profiles. Apart from us, only the companies in section 4 handle it, and other players see only what section 1 lists.</p>
 
 <h2 id="ads">3. Ads</h2>
 <p>The free version shows ads from <strong>Google AdMob</strong>. Every ad request asks for <strong>non-personalised ads</strong>, so ads are not based on your past behaviour. To show and count ads, limit how often you see the same one and prevent fraud, Google may use an identifier that is not the advertising ID and a rough location worked out from your internet connection. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
@@ -112,7 +112,8 @@ PAGES["privacy/"] = {
 <li><strong>GitHub</strong> (GitHub, Inc., United States) hosts this website, including the page a shared link or room invite opens when the app is not installed. GitHub logs visitors’ internet addresses for security. We do not see those logs.</li>
 </ul>
 <p>Daily reminders are scheduled on your device. No push notification token is sent to us.</p>
-<p>These providers handle data under their own data processing terms. Where data leaves your country, those terms include the safeguards the law requires, such as the European Commission’s standard contractual clauses. Email us if you want to know more about them.</p>
+<p>Convex and RevenueCat handle data for us, under their data processing terms. Google, Apple and GitHub also decide for themselves how they use what they receive, under their own privacy policies.</p>
+<p><strong>Your data leaves your country.</strong> Our server is in Ireland wherever you play, and some of these companies are in the United States. For data that leaves the European Economic Area or the United Kingdom, their terms include safeguards such as the European Commission’s standard contractual clauses. Email us if you want to know more about them.</p>
 
 <h2 id="bases">5. Legal bases</h2>
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
@@ -135,7 +136,7 @@ PAGES["privacy/"] = {
 
 <h2 id="children">7. Children</h2>
 <p>You must be 13 or older to play. If you say you are under 13, the app does not let you continue, and we do not knowingly collect data from children under 13. Every player gets non-personalised ads. If you say you are 13 to 17, we tell Google, so that it applies its protections for teens. In friend rooms and ranked, no names are shown and players cannot message each other.</p>
-<p>In some countries you must be older than 13 to agree to the use of your data yourself, up to 16 in parts of the European Union. If you are younger than that, ask a parent or guardian to make the ad choice in Google’s consent form for you. If you believe a child under 13 is playing, email us.</p>
+<p>In some countries you must be older than 13 to agree to the use of your data yourself: up to 16 in parts of the European Union, and up to 18 in Egypt and Saudi Arabia. If you are younger than that, ask a parent or guardian to agree before you play, and to make the ad choice for you if Google’s consent form appears. If you believe a child under 13 is playing, email us.</p>
 
 <h2 id="rights">8. Your rights</h2>
 <p>You can use these rights wherever you live:</p>
@@ -148,8 +149,9 @@ PAGES["privacy/"] = {
 </ul>
 <p>To use them, email us (section 11). We answer within one month, or within 45 days in the United States, and we tell you if the law allows us more time and we need it. It is free, and we will not treat you differently for asking. A guest account names no one, so we may ask for details of your games to find yours. If we still cannot tell which account is yours, we may not be able to act on an email request, but you can delete the account yourself in the app.</p>
 <p>We do not make decisions based only on automated processing that have legal or similarly significant effects on you.</p>
-<p>You can also complain to your data protection authority, for example SDAIA in Saudi Arabia, <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">the authority in your EU country</a> or the ICO in the United Kingdom.</p>
-<p><strong>United States:</strong> we do not sell your personal data, share it for targeted advertising or use it for profiling. If we refuse a request, you can ask us to look at it again.</p>
+<p><strong>Complaints.</strong> If you think we have handled your data wrongly, email us and say it is a complaint. We confirm within 30 days that we have it, look into it without undue delay and tell you the outcome.</p>
+<p>You can also complain to your data protection authority, for example the Personal Data Protection Center in Egypt, SDAIA in Saudi Arabia, <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">the authority in your EU country</a> or the ICO in the United Kingdom.</p>
+<p><strong>United States:</strong> we do not sell your personal data, share it for targeted advertising or use it for profiling. We do not track you across other apps or websites, so a “Do Not Track” signal changes nothing. If we refuse a request, you can ask us to look at it again.</p>
 
 <h2 id="security">9. Security</h2>
 <p>All traffic between the app and our server is encrypted. Your guest sign-in is kept in your device’s Keychain, and the server stores only a hashed password. The server, not the app, decides game results and scores. Only the developer can reach the production server, and that access is protected by multi-factor authentication.</p>
@@ -160,13 +162,13 @@ PAGES["privacy/"] = {
 
 <h2 id="contact">11. Contact</h2>
 {CONTACT_EN}
-<h3 id="eu">Contact for the EU and the UK</h3>
-<p>If you are in the European Economic Area or the United Kingdom, or you are a data protection authority there, contact <strong>Unveiled FC</strong> at <a href="mailto:{EMAIL}">{EMAIL}</a> about anything to do with personal data. We have no office in the EU or the UK.</p>
+<h3 id="eu">If you are in the EU or the UK</h3>
+<p>If you are in the European Economic Area or the United Kingdom, or you are a data protection authority there, contact <strong>Noor El-Din Walid</strong> at <a href="mailto:{EMAIL}">{EMAIL}</a> about anything to do with personal data. We have no office in the EU or the UK.</p>
 """),
     "ar": ("سياسة الخصوصية", "ما يحفظه لاعب الظل ولماذا، ومن يتعامل معه، ومدة حفظه، وكيف تحذفه.", f"""
 <h1>سياسة الخصوصية</h1>
 <p class="meta">تاريخ السريان: {DATE_AR}</p>
-<p class="lead">توضح هذه السياسة ما يحفظه تطبيق لاعب الظل للآيفون والآيباد (الاسم الإنجليزي: Unveiled FC؛ «التطبيق») ولماذا، ومن يتعامل معه أيضًا، ومدة حفظه، وحقوقك. ينشر التطبيقَ مطوّرٌ مستقل («نحن»)، وهو المسؤول عن بياناتك.</p>
+<p class="lead">توضح هذه السياسة ما يحفظه تطبيق لاعب الظل للآيفون والآيباد (الاسم الإنجليزي: Unveiled FC؛ «التطبيق») ولماذا، ومن يتعامل معه أيضًا، ومدة حفظه، وحقوقك. ينشر التطبيق <strong>نور الدين وليد</strong>، وهو مطوّر مستقل («نحن»)، وهو المسؤول عن بياناتك (المتحكم في البيانات).</p>
 
 <div class="note">
 <h2>باختصار</h2>
@@ -211,7 +213,7 @@ PAGES["privacy/"] = {
 <p>لا يرى اللاعبون الآخرون لقبك ولا تخميناتك أبدًا، لكنهم يرون في المباراة المباشرة من فاز بكل جولة. ولا يمكن للاعبين تبادل الرسائل داخل التطبيق. لا تحتوي دعوة الغرفة إلا على رمزها، وأنت من يختار من تصله.</p>
 
 <h2 id="not">2. ما لا نجمعه</h2>
-<p>لا اسم حقيقي ولا بريد إلكتروني ولا رقم هاتف ولا تاريخ ميلاد ولا بطاقة دفع ولا جهات اتصال ولا صور ولا موقع دقيق. لا معرّف إعلانات (IDFA): لا يطلب التطبيق إذن التتبع أبدًا. لا أدوات تحليلات أو تتبع. لا نبيع بياناتك ولا نستخدمها لبناء ملفات إعلانية. لا يتعامل معها نيابة عنا إلا المزوّدون المذكورون في القسم 4، ولا يرى اللاعبون الآخرون إلا ما يذكره القسم 1.</p>
+<p>لا اسم حقيقي ولا بريد إلكتروني ولا رقم هاتف ولا تاريخ ميلاد ولا بطاقة دفع ولا جهات اتصال ولا صور ولا موقع دقيق. لا معرّف إعلانات (IDFA): لا يطلب التطبيق إذن التتبع أبدًا. لا أدوات تحليلات أو تتبع. لا نبيع بياناتك ولا نستخدمها لبناء ملفات إعلانية. لا يتعامل معها غيرنا إلا الشركات المذكورة في القسم 4، ولا يرى اللاعبون الآخرون إلا ما يذكره القسم 1.</p>
 
 <h2 id="ads">3. الإعلانات</h2>
 <p>تعرض النسخة المجانية إعلانات من <strong>Google AdMob</strong>. كل طلب إعلان يطلب <strong>إعلانات غير مخصّصة</strong>، فلا تعتمد الإعلانات على سلوكك السابق. لعرض الإعلانات وعدّها، والحد من تكرار الإعلان نفسه، ومنع الاحتيال، قد تستخدم Google معرّفًا غير معرّف الإعلانات وموقعًا تقريبيًا يُستنتج من اتصالك بالإنترنت. اطّلع على <a href="https://policies.google.com/technologies/partner-sites?hl=ar">كيف تستخدم Google المعلومات من التطبيقات التي تستخدم خدماتها</a>.</p>
@@ -226,7 +228,8 @@ PAGES["privacy/"] = {
 <li><strong>GitHub</strong> (شركة GitHub, Inc. في الولايات المتحدة) تستضيف هذا الموقع، ومنه الصفحة التي يفتحها رابط مشارَك أو دعوة غرفة حين لا يكون التطبيق مثبتًا. تسجّل GitHub عناوين الإنترنت للزوار لأغراض الأمان، ولا نطّلع على هذه السجلات.</li>
 </ul>
 <p>التذكيرات اليومية تُجدول على جهازك، ولا يُرسل إلينا أي رمز للإشعارات.</p>
-<p>يتعامل هؤلاء المزوّدون مع البيانات وفق شروط معالجة البيانات الخاصة بهم. وحين تنتقل البيانات خارج بلدك، تتضمن هذه الشروط الضمانات التي يطلبها القانون، مثل البنود التعاقدية القياسية للمفوضية الأوروبية. راسلنا إذا أردت معرفة المزيد عنها.</p>
+<p>تتعامل Convex وRevenueCat مع البيانات نيابة عنا، وفق شروط معالجة البيانات الخاصة بهما. أما Google وApple وGitHub فتقرر أيضًا بنفسها كيف تستخدم ما يصلها، وفق سياسات الخصوصية الخاصة بها.</p>
+<p><strong>تنتقل بياناتك إلى خارج بلدك.</strong> خادمنا في أيرلندا أينما كنت تلعب، وبعض هذه الشركات في الولايات المتحدة. وحين تنتقل البيانات من المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، تتضمن شروط هذه الشركات ضمانات مثل البنود التعاقدية القياسية للمفوضية الأوروبية. راسلنا إذا أردت معرفة المزيد عنها.</p>
 
 <h2 id="bases">5. الأسس النظامية</h2>
 <p>حين تطلب قوانين مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، أو نظام حماية البيانات الشخصية في المملكة العربية السعودية، أساسًا نظاميًا، فإننا نعتمد على:</p>
@@ -249,7 +252,7 @@ PAGES["privacy/"] = {
 
 <h2 id="children">7. الأطفال</h2>
 <p>يجب أن يكون عمرك 13 سنة أو أكثر لتلعب. إذا ذكرت أن عمرك أقل من 13، لا يسمح لك التطبيق بالمتابعة، ولا نجمع عن علم بيانات أطفال دون 13 سنة. كل اللاعبين يرون إعلانات غير مخصّصة. وإذا ذكرت أن عمرك بين 13 و17 سنة، نخبر Google بذلك لتطبّق حمايتها للمراهقين. وفي غرف الأصدقاء ومباريات التصنيف، لا تظهر أي أسماء ولا يمكن للاعبين تبادل الرسائل.</p>
-<p>في بعض البلدان يجب أن يكون عمرك أكثر من 13 سنة لتوافق بنفسك على استخدام بياناتك، وقد يصل ذلك إلى 16 سنة في بعض دول الاتحاد الأوروبي. إذا كنت أصغر من ذلك، فاطلب من أحد والديك أو وليّك أن يختار عنك في نموذج موافقة Google على الإعلانات. وإذا كنت تعتقد أن طفلًا دون 13 سنة يلعب، فراسلنا.</p>
+<p>في بعض البلدان يجب أن يكون عمرك أكثر من 13 سنة لتوافق بنفسك على استخدام بياناتك: حتى 16 سنة في بعض دول الاتحاد الأوروبي، وحتى 18 سنة في مصر والمملكة العربية السعودية. إذا كنت أصغر من ذلك، فاطلب من أحد والديك أو وليّك أن يوافق قبل أن تلعب، وأن يختار عنك إذا ظهر نموذج موافقة Google على الإعلانات. وإذا كنت تعتقد أن طفلًا دون 13 سنة يلعب، فراسلنا.</p>
 
 <h2 id="rights">8. حقوقك</h2>
 <p>يمكنك استخدام هذه الحقوق أينما كنت تعيش:</p>
@@ -262,8 +265,9 @@ PAGES["privacy/"] = {
 </ul>
 <p>لاستخدام هذه الحقوق، راسلنا (القسم 11). نرد خلال شهر واحد، أو خلال 45 يومًا في الولايات المتحدة، ونخبرك إذا سمح لنا القانون بوقت أطول واحتجنا إليه. الطلب مجاني، ولن نعاملك بشكل مختلف بسببه. حساب الضيف لا يحدد هوية أحد، لذلك قد نطلب تفاصيل عن مبارياتك لنعثر على حسابك. وإذا لم نتمكن من معرفته، فقد لا نستطيع تنفيذ الطلب المرسل بالبريد، لكن يمكنك حذف الحساب بنفسك من التطبيق.</p>
 <p>لا نتخذ قرارات تعتمد على المعالجة الآلية وحدها وتترتب عليها آثار قانونية أو آثار كبيرة مشابهة عليك.</p>
-<p>ويمكنك أيضًا تقديم شكوى إلى جهة حماية البيانات في بلدك، مثل الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) في المملكة العربية السعودية، أو <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">الجهة المختصة في بلدك بالاتحاد الأوروبي</a>، أو مكتب مفوض المعلومات (ICO) في المملكة المتحدة.</p>
-<p><strong>الولايات المتحدة:</strong> لا نبيع بياناتك الشخصية، ولا نشاركها للإعلانات الموجّهة، ولا نستخدمها لبناء ملفات عنك. وإذا رفضنا طلبًا، يمكنك أن تطلب منا مراجعته مرة أخرى.</p>
+<p><strong>الشكاوى.</strong> إذا رأيت أننا أخطأنا في التعامل مع بياناتك، فراسلنا واذكر أنها شكوى. نؤكد لك استلامها خلال 30 يومًا، وننظر فيها دون تأخير غير مبرر، ونخبرك بالنتيجة.</p>
+<p>ويمكنك أيضًا تقديم شكوى إلى جهة حماية البيانات في بلدك، مثل مركز حماية البيانات الشخصية في مصر، أو الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) في المملكة العربية السعودية، أو <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">الجهة المختصة في بلدك بالاتحاد الأوروبي</a>، أو مكتب مفوض المعلومات (ICO) في المملكة المتحدة.</p>
+<p><strong>الولايات المتحدة:</strong> لا نبيع بياناتك الشخصية، ولا نشاركها للإعلانات الموجّهة، ولا نستخدمها لبناء ملفات عنك. ولا نتتبعك عبر التطبيقات أو المواقع الأخرى، لذلك لا تغيّر إشارة «عدم التتبع» (Do Not Track) شيئًا. وإذا رفضنا طلبًا، يمكنك أن تطلب منا مراجعته مرة أخرى.</p>
 
 <h2 id="security">9. الأمان</h2>
 <p>كل الاتصالات بين التطبيق وخادمنا مشفّرة. يُحفظ دخول الضيف في سلسلة المفاتيح على جهازك، ولا يحفظ الخادم إلا كلمة مرور مشفّرة. الخادم، لا التطبيق، هو من يحدد نتائج المباريات والنقاط. لا يصل إلى خادم الإنتاج إلا المطوّر، وهذا الوصول محمي بالتحقق متعدد العوامل.</p>
@@ -274,8 +278,8 @@ PAGES["privacy/"] = {
 
 <h2 id="contact">11. التواصل</h2>
 {CONTACT_AR}
-<h3 id="eu">التواصل في الاتحاد الأوروبي والمملكة المتحدة</h3>
-<p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، أو كنت جهة لحماية البيانات هناك، فتواصل مع <strong>Unveiled FC</strong> على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a> في كل ما يخص البيانات الشخصية. ليس لدينا مكتب في الاتحاد الأوروبي أو المملكة المتحدة.</p>
+<h3 id="eu">إذا كنت في الاتحاد الأوروبي أو المملكة المتحدة</h3>
+<p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة، أو كنت جهة لحماية البيانات هناك، فتواصل مع <strong>نور الدين وليد</strong> على <a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a> في كل ما يخص البيانات الشخصية. ليس لدينا مكتب في الاتحاد الأوروبي أو المملكة المتحدة.</p>
 """),
 }
 
@@ -284,7 +288,7 @@ PAGES["terms/"] = {
     "en": ("Terms of Use", "The rules for using Unveiled FC.", f"""
 <h1>Terms of Use</h1>
 <p class="meta">Effective date: {DATE_EN}</p>
-<p class="lead">These terms are an agreement between you and the independent developer who publishes Unveiled FC (Arabic name: لاعب الظل; “we”, “us”). By using the app you agree to them. Our <a href="../privacy/">Privacy Policy</a> explains how we handle your data.</p>
+<p class="lead">These terms are an agreement between you and <strong>Noor El-Din Walid</strong>, the independent developer who publishes Unveiled FC (Arabic name: لاعب الظل; “we”, “us”). By using the app you agree to them. Our <a href="../privacy/">Privacy Policy</a> explains how we handle your data.</p>
 
 <h2 id="who">1. Who can play</h2>
 <p>You must be 13 or older. If you are under the age of majority where you live, a parent or guardian must agree to these terms for you.</p>
@@ -320,7 +324,7 @@ PAGES["terms/"] = {
 <p><strong>Price and payment.</strong> The app shows the price, and the length of a subscription, before you buy. Apple takes the payment from your Apple Account when you confirm, and Apple’s terms apply to the payment.</p>
 <p><strong>Renewal and cancelling.</strong> A subscription renews for the same period unless you cancel it at least 24 hours before the current period ends. Manage or cancel it in your App Store settings. After you cancel, Pro stays on until the end of the period you paid for. Deleting the app, signing out, deleting your account or buying Pro lifetime does not cancel a subscription: you need to cancel it yourself.</p>
 <p><strong>Restoring.</strong> Purchases belong to the Apple Account that made them. On a new device or guest account, open <strong>Settings › Subscription</strong> and tap <strong>Restore purchase</strong>. A purchase works for one guest account at a time.</p>
-<p><strong>Refunds.</strong> Apple handles refunds at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. This does not limit any right to cancel or be refunded that the law where you live gives you.</p>
+<p><strong>Refunds.</strong> Apple handles refunds at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. This does not limit any right to cancel or be refunded that the law where you live gives you. In the EU and the UK, that can include cancelling a purchase or a subscription within 14 days. Apple handles that too, in the purchase history of your Apple Account. If Apple does not solve it, email us and we will help you with your request.</p>
 <p>What you buy has no cash value and cannot be sold or passed to someone else.</p>
 
 <h2 id="changes">8. Changes and availability</h2>
@@ -334,7 +338,9 @@ PAGES["terms/"] = {
 <p>You can stop using the app and delete your account any time (<a href="../delete-account/">how</a>). These terms then end, except the sections that by their nature continue.</p>
 
 <h2 id="apple">11. Apple</h2>
-<p>We give you a personal, non-transferable licence to use the app on any Apple device that you own or control, as Apple’s App Store usage rules allow. These terms are between you and us, not Apple. Apple is not responsible for the app or its content, has no duty to provide maintenance or support for it, and is not responsible for any claims about it, including product liability, legal compliance or intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you. You confirm that you are not in a country under a U.S. Government embargo and are not on any U.S. Government list of prohibited or restricted parties.</p>
+<p>We give you a personal, non-transferable licence to use the app on any Apple device that you own or control, as Apple’s App Store usage rules allow. Accounts linked to yours through Family Sharing, volume purchasing or Legacy Contacts may use it too, where those rules allow. These terms are between you and us, not Apple. We, not Apple, are responsible for the app and its content, and for any maintenance or support. Apple has no duty to provide either.</p>
+<p>If the app does not meet a warranty that applies to it, you can tell Apple, and Apple will refund the price you paid for the app, if any. As far as the law allows, Apple has no other warranty duty for the app, and any other claim, loss or cost from that failure is our responsibility. We, not Apple, are also responsible for any other claim from you or someone else about the app or your use of it, including claims about product liability, legal requirements, consumer protection or privacy, and for dealing with any claim that the app infringes someone’s intellectual property.</p>
+<p>Follow any other agreement that applies while you use the app, such as your mobile data plan. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you. You confirm that you are not in a country that is under a U.S. Government embargo or that the U.S. Government has named a “terrorist supporting” country, and that you are not on any U.S. Government list of prohibited or restricted parties.</p>
 
 <h2 id="contact">12. Contact</h2>
 {CONTACT_EN}
@@ -342,7 +348,7 @@ PAGES["terms/"] = {
     "ar": ("شروط الاستخدام", "قواعد استخدام لاعب الظل.", f"""
 <h1>شروط الاستخدام</h1>
 <p class="meta">تاريخ السريان: {DATE_AR}</p>
-<p class="lead">هذه الشروط اتفاق بينك وبين المطوّر المستقل الذي ينشر لاعب الظل (الاسم الإنجليزي: Unveiled FC؛ «نحن»). باستخدامك التطبيق فإنك توافق عليها. وتوضح <a href="../privacy/">سياسة الخصوصية</a> كيف نتعامل مع بياناتك.</p>
+<p class="lead">هذه الشروط اتفاق بينك وبين <strong>نور الدين وليد</strong>، المطوّر المستقل الذي ينشر لاعب الظل (الاسم الإنجليزي: Unveiled FC؛ «نحن»). باستخدامك التطبيق فإنك توافق عليها. وتوضح <a href="../privacy/">سياسة الخصوصية</a> كيف نتعامل مع بياناتك.</p>
 
 <h2 id="who">1. من يمكنه اللعب</h2>
 <p>يجب أن يكون عمرك 13 سنة أو أكثر. وإذا كنت دون سن الرشد في بلدك، فيجب أن يوافق أحد والديك أو وليّك على هذه الشروط نيابة عنك.</p>
@@ -378,7 +384,7 @@ PAGES["terms/"] = {
 <p><strong>السعر والدفع.</strong> يعرض التطبيق السعر، ومدة الاشتراك، قبل الشراء. تخصم Apple المبلغ من حسابك لديها عند تأكيد الشراء، وتسري شروط Apple على الدفع.</p>
 <p><strong>التجديد والإلغاء.</strong> يتجدد الاشتراك لمدة مماثلة ما لم تلغه قبل انتهاء الفترة الحالية بـ 24 ساعة على الأقل. يمكنك إدارته أو إلغاؤه من إعدادات App Store. بعد الإلغاء، يبقى برو مفعّلًا حتى نهاية الفترة التي دفعت ثمنها. حذف التطبيق أو تسجيل الخروج أو حذف حسابك أو شراء برو مدى الحياة لا يلغي الاشتراك: عليك أن تلغيه بنفسك.</p>
 <p><strong>الاستعادة.</strong> المشتريات تخص حساب Apple الذي اشتراها. على جهاز جديد أو حساب ضيف جديد، افتح <strong>الإعدادات › الاشتراك</strong> واضغط <strong>استعادة الشراء</strong>. يعمل الشراء مع حساب ضيف واحد في كل مرة.</p>
-<p><strong>استرداد المبلغ.</strong> تتولى Apple طلبات الاسترداد على <a href="https://reportaproblem.apple.com/" dir="ltr">reportaproblem.apple.com</a>. ولا يحدّ ذلك من أي حق في الإلغاء أو الاسترداد يمنحك إياه القانون حيث تعيش.</p>
+<p><strong>استرداد المبلغ.</strong> تتولى Apple طلبات الاسترداد على <a href="https://reportaproblem.apple.com/" dir="ltr">reportaproblem.apple.com</a>. ولا يحدّ ذلك من أي حق في الإلغاء أو الاسترداد يمنحك إياه القانون حيث تعيش. وقد يشمل ذلك في الاتحاد الأوروبي والمملكة المتحدة إلغاء الشراء أو الاشتراك خلال 14 يومًا. وتتولى Apple ذلك أيضًا، من سجل المشتريات في حسابك لدى Apple. وإذا لم تحل Apple المشكلة، فراسلنا وسنساعدك في طلبك.</p>
 <p>ما تشتريه لا قيمة نقدية له، ولا يجوز بيعه أو نقله إلى شخص آخر.</p>
 
 <h2 id="changes">8. التغييرات والتوفر</h2>
@@ -392,7 +398,9 @@ PAGES["terms/"] = {
 <p>يمكنك التوقف عن استخدام التطبيق وحذف حسابك متى شئت (<a href="../delete-account/">الطريقة</a>). وتنتهي هذه الشروط حينها، إلا الأقسام التي تستمر بطبيعتها.</p>
 
 <h2 id="apple">11. Apple</h2>
-<p>نمنحك ترخيصًا شخصيًا غير قابل للتحويل لاستخدام التطبيق على أي جهاز Apple تملكه أو تتحكم فيه، وفق ما تسمح به قواعد استخدام App Store. هذه الشروط بينك وبيننا، لا بينك وبين Apple. Apple غير مسؤولة عن التطبيق أو محتواه، ولا يلزمها تقديم صيانة أو دعم له، وليست مسؤولة عن أي مطالبات تتعلق به، بما فيها مطالبات مسؤولية المنتج أو الامتثال للقانون أو الملكية الفكرية. Apple وشركاتها التابعة مستفيدون من هذه الشروط بصفتهم طرفًا ثالثًا، ويحق لهم إنفاذها تجاهك. وتؤكد أنك لست في بلد خاضع لحظر من حكومة الولايات المتحدة، ولست مدرجًا في أي قائمة لدى حكومة الولايات المتحدة للأطراف المحظورة أو المقيّدة.</p>
+<p>نمنحك ترخيصًا شخصيًا غير قابل للتحويل لاستخدام التطبيق على أي جهاز Apple تملكه أو تتحكم فيه، وفق ما تسمح به قواعد استخدام App Store. ويمكن أن تستخدمه أيضًا الحسابات المرتبطة بحسابك عبر المشاركة العائلية أو الشراء بالجملة أو جهات الإرث، حيث تسمح هذه القواعد. هذه الشروط بينك وبيننا، لا بينك وبين Apple. ونحن، لا Apple، المسؤولون عن التطبيق ومحتواه وعن أي صيانة أو دعم له، ولا يلزم Apple تقديم أي منهما.</p>
+<p>إذا لم يستوفِ التطبيق ضمانًا يسري عليه، يمكنك إبلاغ Apple، وستعيد إليك Apple ثمن التطبيق إن كنت قد دفعت ثمنًا له. وبالقدر الذي يسمح به القانون، لا يقع على Apple أي التزام آخر بالضمان، ونتحمل نحن أي مطالبة أو خسارة أو تكلفة أخرى تنتج عن ذلك. ونحن أيضًا، لا Apple، المسؤولون عن أي مطالبة أخرى منك أو من غيرك تتعلق بالتطبيق أو باستخدامك له، بما فيها مطالبات مسؤولية المنتج والمتطلبات القانونية وحماية المستهلك والخصوصية، وعن التعامل مع أي مطالبة بأن التطبيق ينتهك ملكية فكرية لغيرنا.</p>
+<p>التزم بأي اتفاق آخر يسري أثناء استخدامك التطبيق، مثل باقة بيانات هاتفك. Apple وشركاتها التابعة مستفيدون من هذه الشروط بصفتهم طرفًا ثالثًا، ويحق لهم إنفاذها تجاهك. وتؤكد أنك لست في بلد خاضع لحظر من حكومة الولايات المتحدة أو تصنّفه حكومتها بلدًا «داعمًا للإرهاب»، ولست مدرجًا في أي قائمة لدى حكومة الولايات المتحدة للأطراف المحظورة أو المقيّدة.</p>
 
 <h2 id="contact">12. التواصل</h2>
 {CONTACT_AR}
