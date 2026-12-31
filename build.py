@@ -5,8 +5,10 @@ import sys
 
 OUT = sys.argv[1]
 BASE = "https://unveiled-fc-app.github.io/"
-DATE_EN = "27 December 2026"
-DATE_AR = "27 ديسمبر 2026"
+DATE_EN = "31 December 2026"
+DATE_AR = "31 ديسمبر 2026"
+TERMS_DATE_EN = "27 December 2026"
+TERMS_DATE_AR = "27 ديسمبر 2026"
 
 EMAIL = "unveiledfc@gmail.com"
 CONTACT_EN = f'<p>For any issue or question, email us at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
@@ -85,7 +87,7 @@ PAGES["privacy/"] = {
 <tr><th scope="row">Extra-game codes</th><td>If the app offers an extra game for watching an ad, it uses a single-use code. Google confirms to our server that the ad finished. The code names no one.</td><td>Our server</td></tr>
 <tr><th scope="row">Purchases</th><td>What you own: Pro and which plan, when a subscription ends, and Remove ads, so the app can turn them on. We also count how many people own each, as a number only. We never receive your card or your name, or which Apple Account paid.</td><td>Our server and RevenueCat (section 4)</td></tr>
 <tr><th scope="row">Feedback and reports</th><td>If you send feedback, a problem or a mistake: its type, what you write (up to 500 characters), the date, your app version and language, your account’s random ID in the app and, for a mistake, the reason you chose and the game and puzzle. We use it to fix and improve the app. Please don’t write personal details in it. We cannot reply, because we have no contact details for you.</td><td>Our server, for 90 days</td></tr>
-<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are, how many joined and how many played each day, which language they use, how many play as a guest or have connected Apple or Google, how many matches were played in each game and mode, and how often a puzzle was solved. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles and improve the app.</td><td>Our server</td></tr>
+<tr><th scope="row">Totals</th><td>From the data above we count totals: how many players there are and which language they use, how many joined each day, how many played each day and in the last 7 and 30 days, how many new players came back the next day and a week later, how many play as a guest or have connected Apple or Google, how many matches were played in each game and mode and by how many people, how many people used up their free games or ranked matches or got an extra game for an ad, how many matches a lower daily limit would have stopped, how searches for a ranked rival ended and how long they took, and how often a puzzle was solved. We also estimate how much of our server the games use. The totals hold no ID, and we never show any of these groups with fewer than 10 people. We use them to choose puzzles, set the free limits, plan our costs and improve the app.</td><td>Our server</td></tr>
 <tr><th scope="row">Nickname, kit and settings</th><td>Your nickname, kit colours, game settings, appearance and reminder time.</td><td>Your device only, never sent to us</td></tr>
 </tbody>
 </table></div>
@@ -121,7 +123,7 @@ PAGES["privacy/"] = {
 <p>Where laws such as the EU and UK GDPR or Saudi Arabia’s Personal Data Protection Law ask for a legal basis, we rely on:</p>
 <ul>
 <li><strong>providing the service you asked for</strong>: your sign-in, language, games, progress, friend rooms, ranked and purchases;</li>
-<li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, fixing crashes, using the feedback and reports you choose to send, and counting totals without IDs to choose puzzles and improve the app;</li>
+<li><strong>legitimate interests</strong>: keeping the game fair and secure (including the app check, sign-in limits and connection status), preventing abuse, fixing crashes, using the feedback and reports you choose to send, and counting totals without IDs to choose puzzles, set the free limits, plan our costs and improve the app;</li>
 <li><strong>consent</strong> for ads where the law requires it, which you can withdraw any time (section 3).</li>
 </ul>
 
@@ -206,7 +208,7 @@ PAGES["privacy/"] = {
 <tr><th scope="row">رموز المباراة الإضافية</th><td>إذا عرض التطبيق مباراة إضافية مقابل مشاهدة إعلان، فإنه يستخدم رمزًا صالحًا لمرة واحدة. تؤكد Google لخادمنا أن الإعلان انتهى. الرمز لا يحدد هوية أحد.</td><td>خادمنا</td></tr>
 <tr><th scope="row">المشتريات</th><td>ما تملكه: برو وخطته، وموعد انتهاء الاشتراك، وإزالة الإعلانات، ليفعّلها التطبيق لك. ونحسب أيضًا عدد من يملك كلًّا منها، كرقم فقط. لا تصلنا بطاقتك ولا اسمك أبدًا، ولا نعرف أي حساب Apple دفع.</td><td>خادمنا وRevenueCat (القسم 4)</td></tr>
 <tr><th scope="row">الآراء والبلاغات</th><td>إذا أرسلت رأيًا أو مشكلة أو خطأ، نحفظ نوعه، وما تكتبه (حتى 500 حرف)، والتاريخ، وإصدار التطبيق ولغته، والمعرّف العشوائي لحسابك في التطبيق، ونحفظ مع بلاغ الخطأ السبب الذي اخترته واللعبة واللغز. نستخدمها لإصلاح التطبيق وتحسينه. من فضلك لا تكتب فيها بيانات شخصية. ولا يمكننا الرد لأننا لا نملك وسيلة تواصل معك.</td><td>خادمنا، لمدة 90 يومًا</td></tr>
-<tr><th scope="row">الأرقام الإجمالية</th><td>من البيانات أعلاه نحسب أرقامًا إجمالية: عدد اللاعبين، وعدد من انضموا ومن لعبوا كل يوم، ولغاتهم، وعدد من يلعبون كضيوف ومن ربطوا Apple أو Google، وعدد المباريات في كل لعبة وكل طور، ونسبة حل كل لغز. لا تحمل هذه الأرقام أي معرّف، ولا نُظهر أبدًا أي مجموعة منها تقل عن 10 أشخاص. نستخدمها لاختيار الألغاز وتحسين التطبيق.</td><td>خادمنا</td></tr>
+<tr><th scope="row">الأرقام الإجمالية</th><td>من البيانات أعلاه نحسب أرقامًا إجمالية: عدد اللاعبين ولغاتهم، وعدد من انضموا كل يوم، وعدد من لعبوا كل يوم وفي آخر 7 أيام وآخر 30 يومًا، وعدد اللاعبين الجدد الذين عادوا في اليوم التالي وبعد أسبوع، وعدد من يلعبون كضيوف ومن ربطوا Apple أو Google، وعدد المباريات في كل لعبة وكل طور وعدد من لعبوها، وعدد من استنفدوا مبارياتهم المجانية أو مباريات التصنيف أو حصلوا على مباراة إضافية مقابل إعلان، وعدد المباريات التي كان سيمنعها حدّ يومي أقل، ونتائج البحث عن منافس في التصنيف ومدته، ونسبة حل كل لغز. ونقدّر أيضًا مقدار ما تستهلكه الألعاب من خادمنا. لا تحمل هذه الأرقام أي معرّف، ولا نُظهر أبدًا أي مجموعة منها تقل عن 10 أشخاص. نستخدمها لاختيار الألغاز وتحديد الحدود المجانية وتخطيط تكاليفنا وتحسين التطبيق.</td><td>خادمنا</td></tr>
 <tr><th scope="row">اللقب والقميص والإعدادات</th><td>لقبك وألوان قميصك وإعدادات اللعب والمظهر ووقت التذكير.</td><td>جهازك فقط، ولا تُرسل إلينا</td></tr>
 </tbody>
 </table></div>
@@ -242,7 +244,7 @@ PAGES["privacy/"] = {
 <p>حين تطلب قوانين مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، أو نظام حماية البيانات الشخصية في المملكة العربية السعودية، أساسًا نظاميًا، فإننا نعتمد على:</p>
 <ul>
 <li><strong>تقديم الخدمة التي طلبتها</strong>: تسجيل الدخول واللغة والمباريات والتقدّم وغرف الأصدقاء ومباريات التصنيف والمشتريات؛</li>
-<li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة (بما في ذلك فحص التطبيق وحدود الدخول وحالة الاتصال)، ومنع إساءة الاستخدام، وإصلاح الأعطال، والاستفادة من الآراء والبلاغات التي تختار إرسالها، وحساب أرقام إجمالية بلا معرّفات لاختيار الألغاز وتحسين التطبيق؛</li>
+<li><strong>المصلحة المشروعة</strong>: إبقاء اللعبة عادلة وآمنة (بما في ذلك فحص التطبيق وحدود الدخول وحالة الاتصال)، ومنع إساءة الاستخدام، وإصلاح الأعطال، والاستفادة من الآراء والبلاغات التي تختار إرسالها، وحساب أرقام إجمالية بلا معرّفات لاختيار الألغاز وتحديد الحدود المجانية وتخطيط تكاليفنا وتحسين التطبيق؛</li>
 <li><strong>الموافقة</strong> على الإعلانات حيث يشترطها القانون، ويمكنك سحبها متى شئت (القسم 3).</li>
 </ul>
 
@@ -297,7 +299,7 @@ PAGES["privacy/"] = {
 PAGES["terms/"] = {
     "en": ("Terms of Use", "The rules for using Unveiled FC.", f"""
 <h1>Terms of Use</h1>
-<p class="meta">Effective date: {DATE_EN}</p>
+<p class="meta">Effective date: {TERMS_DATE_EN}</p>
 <p class="lead">These terms are an agreement between you and Unveiled FC (Arabic name: لاعب الظل; “we”, “us”). <a href="#contact">Section 12</a> says who publishes it. By using the app you agree to them. Our <a href="../privacy/">Privacy Policy</a> explains how we handle your data.</p>
 
 <h2 id="who">1. Who can play</h2>
@@ -359,7 +361,7 @@ PAGES["terms/"] = {
 """),
     "ar": ("شروط الاستخدام", "قواعد استخدام لاعب الظل.", f"""
 <h1>شروط الاستخدام</h1>
-<p class="meta">تاريخ السريان: {DATE_AR}</p>
+<p class="meta">تاريخ السريان: {TERMS_DATE_AR}</p>
 <p class="lead">هذه الشروط اتفاق بينك وبين لاعب الظل (الاسم الإنجليزي: Unveiled FC؛ «نحن»). ويوضح <a href="#contact">القسم 12</a> من ينشره. باستخدامك التطبيق فإنك توافق عليها. وتوضح <a href="../privacy/">سياسة الخصوصية</a> كيف نتعامل مع بياناتك.</p>
 
 <h2 id="who">1. من يمكنه اللعب</h2>
