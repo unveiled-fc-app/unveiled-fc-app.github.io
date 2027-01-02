@@ -7,8 +7,8 @@ OUT = sys.argv[1]
 BASE = "https://unveiled-fc-app.github.io/"
 DATE_EN = "31 December 2026"
 DATE_AR = "31 ديسمبر 2026"
-TERMS_DATE_EN = "27 December 2026"
-TERMS_DATE_AR = "27 ديسمبر 2026"
+TERMS_DATE_EN = "2 January 2027"
+TERMS_DATE_AR = "2 يناير 2027"
 
 EMAIL = "unveiledfc@gmail.com"
 CONTACT_EN = f'<p>For any issue or question, email us at <a href="mailto:{EMAIL}">{EMAIL}</a>. If you write to us, we use your email address and message only to answer you, and we delete them once your request is settled.</p>'
@@ -332,7 +332,7 @@ PAGES["terms/"] = {
 <ul>
 <li><strong>Pro, monthly or yearly:</strong> a subscription with unlimited solo and ranked matches, no ads, 10-round matches and larger friend rooms. It renews automatically until you cancel it.</li>
 <li><strong>Pro lifetime:</strong> the same features for one payment that never renews, for as long as we offer the app.</li>
-<li><strong>Remove ads:</strong> one payment that removes the ads shown after matches. The daily limits stay, and you can still choose to watch an ad for an extra game where the app offers it.</li>
+<li><strong>Remove ads:</strong> one payment that removes the ads shown after matches, daily puzzles and friend rooms. The daily limits stay, and you can still choose to watch an ad for an extra game where the app offers it.</li>
 </ul>
 <p><strong>Price and payment.</strong> The app shows the price, and the length of a subscription, before you buy. Apple takes the payment from your Apple Account when you confirm, and Apple’s terms apply to the payment.</p>
 <p><strong>Renewal and cancelling.</strong> A subscription renews for the same period unless you cancel it at least 24 hours before the current period ends. Manage or cancel it in your App Store settings. After you cancel, Pro stays on until the end of the period you paid for. Deleting the app, signing out, deleting your account or buying Pro lifetime does not cancel a subscription: you need to cancel it yourself.</p>
@@ -394,7 +394,7 @@ PAGES["terms/"] = {
 <ul>
 <li><strong>برو الشهري أو السنوي:</strong> اشتراك يمنحك مباريات فردية ومباريات تصنيف بلا حدود، ودون إعلانات، ومباريات من 10 جولات، وغرف أصدقاء أكبر. يتجدد تلقائيًا حتى تلغيه.</li>
 <li><strong>برو مدى الحياة:</strong> المزايا نفسها بدفعة واحدة لا تتجدد، ما دمنا نقدّم التطبيق.</li>
-<li><strong>إزالة الإعلانات:</strong> دفعة واحدة تزيل الإعلانات التي تظهر بعد المباريات. تبقى الحدود اليومية، ويمكنك أن تختار مشاهدة إعلان مقابل مباراة إضافية حين يعرض التطبيق ذلك.</li>
+<li><strong>إزالة الإعلانات:</strong> دفعة واحدة تزيل الإعلانات التي تظهر بعد المباريات والجولات اليومية وغرف الأصدقاء. تبقى الحدود اليومية، ويمكنك أن تختار مشاهدة إعلان مقابل مباراة إضافية حين يعرض التطبيق ذلك.</li>
 </ul>
 <p><strong>السعر والدفع.</strong> يعرض التطبيق السعر، ومدة الاشتراك، قبل الشراء. تخصم Apple المبلغ من حسابك لديها عند تأكيد الشراء، وتسري شروط Apple على الدفع.</p>
 <p><strong>التجديد والإلغاء.</strong> يتجدد الاشتراك لمدة مماثلة ما لم تلغه قبل انتهاء الفترة الحالية بـ 24 ساعة على الأقل. يمكنك إدارته أو إلغاؤه من إعدادات App Store. بعد الإلغاء، يبقى برو مفعّلًا حتى نهاية الفترة التي دفعت ثمنها. حذف التطبيق أو تسجيل الخروج أو حذف حسابك أو شراء برو مدى الحياة لا يلغي الاشتراك: عليك أن تلغيه بنفسك.</p>
